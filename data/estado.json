@@ -1139,7 +1139,11 @@
   },
   "22798746244": {
    "data": "2026-11-29T17:30:30.117039-03:00",
-   "numero": 207
+   "numero": 207,
+   "redes": {
+    "instagram": "18654340933032498",
+    "facebook": "1285421497997084_122124947763496709"
+   }
   }
  },
  "precos": {
@@ -2336,26 +2340,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "22798746244",
-  "nome": "Jogos ​​Labirinto Magnético Montessori de Madeira - Classificação de Cores para Criança / Infantil Brinquedo Educativo",
-  "preco": 29.9,
-  "preco_original": 80.81,
-  "desconto": 63,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mmtqm35vncw2e0",
-  "link": "https://s.shopee.com.br/9fMqrKhf4z",
-  "link_produto": "https://shopee.com.br/product/1257233492/22798746244",
-  "vendas": 1794,
-  "nota": 4.9,
-  "loja": "MEDOOSI-BR",
-  "palavra": "brinquedo educativo",
-  "categoria": "Outros",
-  "pontos": 174.73750435945186,
-  "bonus_tendencia": 24.6,
-  "numero": 207,
-  "legenda": "🚨 Achado detectado no radar!\n\n🛍️ Jogos ​​Labirinto Magnético Montessori de Madeira - Classificação de Cores para Criança…\n\n💸 De R$ 80,81 por R$ 29,90 (63% OFF)\n⭐ 4.9 • +1794 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 207 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 207,
