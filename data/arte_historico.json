@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble1",
-   "Bubble20",
-   "Bubble3"
-  ],
-  "frases": [
-   "organiza tudinho",
-   "estética de Pinterest",
-   "facilita a rotina"
-  ],
-  "manchete": [
-   "sua casa mais",
-   "ORGANIZADA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "coral",
@@ -268,5 +245,26 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble16",
+   "Bubble13",
+   "Bubble21"
+  ],
+  "frases": [
+   "prende com ímã",
+   "cabe em qualquer cantinho",
+   "cheio de charme"
+  ],
+  "manchete": [
+   "o achado que",
+   "FALTAVA"
+  ],
+  "tema": null
  }
 ]
