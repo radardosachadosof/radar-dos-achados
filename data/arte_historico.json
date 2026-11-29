@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia",
-   "coral"
-  ],
-  "baloes": [
-   "Bubble14",
-   "Bubble21",
-   "Bubble4"
-  ],
-  "frases": [
-   "tecnologia prática",
-   "achado do dia",
-   "bem avaliado"
-  ],
-  "manchete": [
-   "pra facilitar sua",
-   "ROTINA"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -269,5 +247,26 @@
    "LINDO"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble20",
+   "Bubble14",
+   "Bubble9"
+  ],
+  "frases": [
+   "me cuido, me amo",
+   "design minimalista",
+   "amei demais"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
