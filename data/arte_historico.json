@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "coral",
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble18",
-   "Bubble12",
-   "Bubble19"
-  ],
-  "frases": [
-   "vem em kit",
-   "vale cada centavo",
-   "fofo demais"
-  ],
-  "manchete": [
-   "o achado que",
-   "FALTAVA"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "amarelo",
@@ -264,6 +241,30 @@
   "manchete": [
    "o achado que",
    "FALTAVA"
+  ],
+  "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "amarelo",
+   "salvia",
+   "rosa",
+   "coral"
+  ],
+  "baloes": [
+   "Bubble2",
+   "Bubble4",
+   "Bubble5"
+  ],
+  "frases": [
+   "resistente à água",
+   "lindo e funcional",
+   "simples e lindo"
+  ],
+  "manchete": [
+   "olha que",
+   "ACHADO"
   ],
   "tema": null
  }

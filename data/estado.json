@@ -1,5 +1,5 @@
 {
- "contador": 207,
+ "contador": 208,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -390,8 +390,8 @@
    "numero": 75
   },
   "22299265128": {
-   "data": "2026-10-15T15:50:50.938707-03:00",
-   "numero": 76
+   "data": "2026-11-29T23:42:58.873166-03:00",
+   "numero": 208
   },
   "22698099010": {
    "data": "2026-10-15T18:43:15.006597-03:00",
@@ -1693,6 +1693,10 @@
    {
     "data": "2026-10-15T15:50:50.938698-03:00",
     "preco": 29.99
+   },
+   {
+    "data": "2026-11-29T23:42:58.873156-03:00",
+    "preco": 29.99
    }
   ],
   "22698099010": [
@@ -2340,8 +2344,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "22299265128",
+  "nome": "Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6'' Grande Capacidade Viagem Trabalho",
+  "preco": 29.99,
+  "preco_original": 99.97,
+  "desconto": 70,
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mtnhizjsx3ifa8",
+  "link": "https://s.shopee.com.br/4qHavblSs2",
+  "link_produto": "https://shopee.com.br/product/1676487555/22299265128",
+  "vendas": 2822,
+  "nota": 4.8,
+  "loja": "TUCAN ",
+  "palavra": "mochila",
+  "categoria": "Outros",
+  "pontos": 184.69329668438604,
+  "bonus_tendencia": 17.9,
+  "numero": 208,
+  "legenda": "💥 Oferta fresquinha!\n\n🛍️ Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6''…\n\n💸 De R$ 99,97 por R$ 29,99 (70% OFF)\n⭐ 4.8 • +2822 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 208 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 208,
+   "id": "22299265128",
+   "nome": "Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6'' Grande Capacidade Viagem Trabalho",
+   "preco": 29.99,
+   "preco_original": 99.97,
+   "desconto": 70,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mtnhizjsx3ifa8",
+   "link": "https://s.shopee.com.br/4qHavblSs2",
+   "categoria": "Outros"
+  },
   {
    "numero": 207,
    "id": "22798746244",
@@ -4530,17 +4564,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-81ztw-mmjhtsen0sn575",
    "link": "https://s.shopee.com.br/1gJ2hYVK0w",
    "categoria": "Outros"
-  },
-  {
-   "numero": 8,
-   "id": "22094282340",
-   "nome": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
-   "preco": 13.35,
-   "preco_original": 40.45,
-   "desconto": 67,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcktsj0au8xj81",
-   "link": "https://s.shopee.com.br/5LCL4ICpG9",
-   "categoria": "Pets"
   }
  ]
 }
