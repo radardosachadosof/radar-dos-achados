@@ -651,7 +651,11 @@
   },
   "58254601572": {
    "data": "2026-11-30T23:02:27.791835-03:00",
-   "numero": 209
+   "numero": 209,
+   "redes": {
+    "instagram": "18240816418323810",
+    "facebook": "1285421497997084_122125246839496709"
+   }
   },
   "58256512525": {
    "data": "2026-10-24T09:49:35.809840-03:00",
@@ -2348,27 +2352,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58254601572",
-  "nome": "Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café",
-  "preco": 59.99,
-  "preco_original": 181.79,
-  "desconto": 67,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ryvmadhah3fb",
-  "link": "https://s.shopee.com.br/20xRSCTIc8",
-  "link_produto": "https://shopee.com.br/product/1557539807/58254601572",
-  "vendas": 2553,
-  "nota": 5.0,
-  "loja": "MODUS  MULTIVENDAS LTDA",
-  "palavra": "garrafa termica",
-  "categoria": "Cozinha",
-  "pontos": 187.73739511883562,
-  "bonus_tendencia": 18.9,
-  "baixou_de": 70.19,
-  "numero": 209,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café\n\n📉 BAIXOU! Estava R$ 70,19\n💸 De R$ 181,79 por R$ 59,99 (67% OFF)\n⭐ 5.0 • +2553 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 209 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 209,
