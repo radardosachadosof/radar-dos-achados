@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "salvia",
-   "coral",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble4",
-   "Bubble2",
-   "Bubble14"
-  ],
-  "frases": [
-   "lindo e funcional",
-   "útil de verdade",
-   "perfeito pro dia a dia"
-  ],
-  "manchete": [
-   "você precisa",
-   "DISSO"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "rosa",
@@ -266,5 +243,27 @@
    "PRÁTICA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "rosa",
+   "coral"
+  ],
+  "baloes": [
+   "Bubble15",
+   "Bubble17",
+   "Bubble12"
+  ],
+  "frases": [
+   "queridinho da Shopee",
+   "estética de Pinterest",
+   "achado do dia"
+  ],
+  "manchete": [
+   "pra facilitar sua",
+   "ROTINA"
+  ],
+  "tema": null
  }
 ]
