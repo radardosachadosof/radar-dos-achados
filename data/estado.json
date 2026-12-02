@@ -1151,7 +1151,11 @@
   },
   "58206129432": {
    "data": "2026-12-02T07:52:39.029996-03:00",
-   "numero": 210
+   "numero": 210,
+   "redes": {
+    "instagram": "18120034379024208",
+    "facebook": "1285421497997084_122125578861496709"
+   }
   }
  },
  "precos": {
@@ -2362,26 +2366,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58206129432",
-  "nome": "Luminária 80W 52CM 42CM 60W Ventilador De Teto 6 Hélices Luz Ajustável Controle Remoto Silencioso E Econômico",
-  "preco": 49.9,
-  "preco_original": 118.81,
-  "desconto": 58,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262k-mld2gm8ly4gf84",
-  "link": "https://s.shopee.com.br/3VmHOGjw4E",
-  "link_produto": "https://shopee.com.br/product/432069203/58206129432",
-  "vendas": 4618,
-  "nota": 4.8,
-  "loja": "T&T Acessorios",
-  "palavra": "luminaria led",
-  "categoria": "Outros",
-  "pontos": 181.88821904981066,
-  "bonus_tendencia": 27.8,
-  "numero": 210,
-  "legenda": "📡 O radar apitou!\n\n🛍️ Luminária 80W 52CM 42CM 60W Ventilador De Teto 6 Hélices Luz Ajustável Controle Remoto…\n\n💸 De R$ 118,81 por R$ 49,90 (58% OFF)\n⭐ 4.8 • +4618 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 210 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 210,
