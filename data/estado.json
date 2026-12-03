@@ -1159,7 +1159,11 @@
   },
   "52069294000": {
    "data": "2026-12-03T12:03:14.362009-03:00",
-   "numero": 211
+   "numero": 211,
+   "redes": {
+    "instagram": "18107445050374872",
+    "facebook": "1285421497997084_122125817637496709"
+   }
   }
  },
  "precos": {
@@ -2376,26 +2380,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "52069294000",
-  "nome": "Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt Soquete E27 Silencioso",
-  "preco": 54.9,
-  "preco_original": 127.67,
-  "desconto": 57,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvxe7q16se0zca",
-  "link": "https://s.shopee.com.br/9pgMpqgqor",
-  "link_produto": "https://shopee.com.br/product/1183719086/52069294000",
-  "vendas": 5688,
-  "nota": 4.8,
-  "loja": "LojaZini",
-  "palavra": "luminaria led",
-  "categoria": "Outros",
-  "pontos": 174.56262495042213,
-  "bonus_tendencia": 25.6,
-  "numero": 211,
-  "legenda": "📡 O radar apitou!\n\n🛍️ Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt Soquete…\n\n💸 De R$ 127,67 por R$ 54,90 (57% OFF)\n⭐ 4.8 • +5688 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 211 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 211,
