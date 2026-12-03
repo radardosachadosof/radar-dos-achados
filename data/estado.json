@@ -1,5 +1,5 @@
 {
- "contador": 210,
+ "contador": 211,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1156,6 +1156,10 @@
     "instagram": "18120034379024208",
     "facebook": "1285421497997084_122125578861496709"
    }
+  },
+  "52069294000": {
+   "data": "2026-12-03T12:03:14.362009-03:00",
+   "numero": 211
   }
  },
  "precos": {
@@ -2364,10 +2368,46 @@
     "data": "2026-12-02T07:52:39.029986-03:00",
     "preco": 49.9
    }
+  ],
+  "52069294000": [
+   {
+    "data": "2026-12-03T12:03:14.361995-03:00",
+    "preco": 54.9
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "52069294000",
+  "nome": "Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt Soquete E27 Silencioso",
+  "preco": 54.9,
+  "preco_original": 127.67,
+  "desconto": 57,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvxe7q16se0zca",
+  "link": "https://s.shopee.com.br/9pgMpqgqor",
+  "link_produto": "https://shopee.com.br/product/1183719086/52069294000",
+  "vendas": 5688,
+  "nota": 4.8,
+  "loja": "LojaZini",
+  "palavra": "luminaria led",
+  "categoria": "Outros",
+  "pontos": 174.56262495042213,
+  "bonus_tendencia": 25.6,
+  "numero": 211,
+  "legenda": "📡 O radar apitou!\n\n🛍️ Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt Soquete…\n\n💸 De R$ 127,67 por R$ 54,90 (57% OFF)\n⭐ 4.8 • +5688 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 211 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 211,
+   "id": "52069294000",
+   "nome": "Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt Soquete E27 Silencioso",
+   "preco": 54.9,
+   "preco_original": 127.67,
+   "desconto": 57,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mvxe7q16se0zca",
+   "link": "https://s.shopee.com.br/9pgMpqgqor",
+   "categoria": "Outros"
+  },
   {
    "numero": 210,
    "id": "58206129432",
@@ -4556,17 +4596,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820lz-mqy706szhts7bf",
    "link": "https://s.shopee.com.br/8V9Mq70lpW",
    "categoria": "Pets"
-  },
-  {
-   "numero": 11,
-   "id": "20298320200",
-   "nome": "Luminária Led Escrever De Caneta Lousa Quadro Mesa Anotações",
-   "preco": 35.49,
-   "preco_original": 118.3,
-   "desconto": 70,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhfp7x0vf1fo3c",
-   "link": "https://s.shopee.com.br/W75twZxmz",
-   "categoria": "Outros"
   }
  ]
 }

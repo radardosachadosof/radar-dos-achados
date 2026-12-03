@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble1",
-   "Bubble9",
-   "Bubble11"
-  ],
-  "frases": [
-   "deixa tudo mais bonito",
-   "design minimalista",
-   "simples e lindo"
-  ],
-  "manchete": [
-   "achadinho",
-   "DO DIA"
-  ],
-  "tema": null
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "salvia"
@@ -263,6 +241,29 @@
   "manchete": [
    "pra facilitar sua",
    "ROTINA"
+  ],
+  "tema": null
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "rosa",
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble21",
+   "Bubble13",
+   "Bubble11"
+  ],
+  "frases": [
+   "luz de LED",
+   "perfeito pro dia a dia",
+   "fácil de usar"
+  ],
+  "manchete": [
+   "achadinho",
+   "DO DIA"
   ],
   "tema": null
  }
