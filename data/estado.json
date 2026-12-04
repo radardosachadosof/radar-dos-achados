@@ -1,5 +1,5 @@
 {
- "contador": 212,
+ "contador": 213,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -222,8 +222,8 @@
    "numero": 39
   },
   "23798831442": {
-   "data": "2026-10-08T12:33:30.085017-03:00",
-   "numero": 40
+   "data": "2026-12-04T17:50:30.803405-03:00",
+   "numero": 213
   },
   "22094984499": {
    "data": "2026-10-08T15:34:45.995144-03:00",
@@ -1477,6 +1477,10 @@
    {
     "data": "2026-10-08T12:33:30.085004-03:00",
     "preco": 13.98
+   },
+   {
+    "data": "2026-12-04T17:50:30.803390-03:00",
+    "preco": 13.98
    }
   ],
   "22094984499": [
@@ -2388,8 +2392,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "23798831442",
+  "nome": "Suporte Porta Ovos Rolante 4 Andares Plástico Durável Organizador de Geladeira 30 Ovos",
+  "preco": 13.98,
+  "preco_original": 45.1,
+  "desconto": 69,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq3rpgz0n2161",
+  "link": "https://s.shopee.com.br/qlY71933A",
+  "link_produto": "https://shopee.com.br/product/429888215/23798831442",
+  "vendas": 4313,
+  "nota": 4.8,
+  "loja": "Good Buy Utilidades do Lar",
+  "palavra": "organizador cozinha",
+  "categoria": "Cozinha",
+  "pontos": 167.94882277887044,
+  "bonus_tendencia": 0.0,
+  "numero": 213,
+  "legenda": "📡 O radar apitou!\n\n🛍️ Suporte Porta Ovos Rolante 4 Andares Plástico Durável Organizador de Geladeira 30 Ovos\n\n💸 De R$ 45,10 por R$ 13,98 (69% OFF)\n⭐ 4.8 • +4313 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 213 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 213,
+   "id": "23798831442",
+   "nome": "Suporte Porta Ovos Rolante 4 Andares Plástico Durável Organizador de Geladeira 30 Ovos",
+   "preco": 13.98,
+   "preco_original": 45.1,
+   "desconto": 69,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq3rpgz0n2161",
+   "link": "https://s.shopee.com.br/qlY71933A",
+   "categoria": "Outros"
+  },
   {
    "numero": 212,
    "id": "58254975674",
@@ -4578,17 +4612,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj6hvwqwhjb79f",
    "link": "https://s.shopee.com.br/3LRITXVupO",
    "categoria": "Pets"
-  },
-  {
-   "numero": 13,
-   "id": "22697654212",
-   "nome": "Luminária De Teto Dobrável Lâmpada De Pétalas 6500K 28w Para Quarto / Sala De Estar / Casa / E27 Mini Luz De Folhas",
-   "preco": 13.99,
-   "preco_original": 39.97,
-   "desconto": 65,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxv4vayy4wcf28",
-   "link": "https://s.shopee.com.br/8Kpx2Mxp2s",
-   "categoria": "Outros"
   }
  ]
 }

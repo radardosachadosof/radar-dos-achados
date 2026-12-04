@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble12",
-   "Bubble8",
-   "Bubble18"
-  ],
-  "frases": [
-   "resistente à água",
-   "meu favorito!",
-   "queridinho da Shopee"
-  ],
-  "manchete": [
-   "o achado que",
-   "FALTAVA"
-  ],
-  "tema": null
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -266,5 +243,26 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble4",
+   "Bubble16",
+   "Bubble19"
+  ],
+  "frases": [
+   "organiza tudinho",
+   "cara de loja cara",
+   "design minimalista"
+  ],
+  "manchete": [
+   "adeus,",
+   "BAGUNÇA"
+  ],
+  "tema": "Organização"
  }
 ]
