@@ -339,7 +339,11 @@
   },
   "58254975674": {
    "data": "2026-12-04T05:44:20.951640-03:00",
-   "numero": 212
+   "numero": 212,
+   "redes": {
+    "instagram": "18083091647397682",
+    "facebook": "1285421497997084_122125975713496709"
+   }
   },
   "22994809836": {
    "data": "2026-10-13T12:35:00.554423-03:00",
@@ -2384,26 +2388,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58254975674",
-  "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
-  "preco": 12.0,
-  "preco_original": 32.43,
-  "desconto": 63,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82620-mkjr5fqpg26e40",
-  "link": "https://s.shopee.com.br/5qAE4izDrZ",
-  "link_produto": "https://shopee.com.br/product/375201738/58254975674",
-  "vendas": 11623,
-  "nota": 4.8,
-  "loja": "LUCKY BAZAR",
-  "palavra": "maquiagem",
-  "categoria": "Beleza",
-  "pontos": 186.2143545490478,
-  "bonus_tendencia": 20.7,
-  "numero": 212,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural ,…\n\n💸 De R$ 32,43 por R$ 12,00 (63% OFF)\n⭐ 4.8 • +11623 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 212 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 212,
