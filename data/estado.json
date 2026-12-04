@@ -223,7 +223,11 @@
   },
   "23798831442": {
    "data": "2026-12-04T17:50:30.803405-03:00",
-   "numero": 213
+   "numero": 213,
+   "redes": {
+    "instagram": "18111253439341721",
+    "facebook": "1285421497997084_122126093475496709"
+   }
   },
   "22094984499": {
    "data": "2026-10-08T15:34:45.995144-03:00",
@@ -2392,26 +2396,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "23798831442",
-  "nome": "Suporte Porta Ovos Rolante 4 Andares Plástico Durável Organizador de Geladeira 30 Ovos",
-  "preco": 13.98,
-  "preco_original": 45.1,
-  "desconto": 69,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq3rpgz0n2161",
-  "link": "https://s.shopee.com.br/qlY71933A",
-  "link_produto": "https://shopee.com.br/product/429888215/23798831442",
-  "vendas": 4313,
-  "nota": 4.8,
-  "loja": "Good Buy Utilidades do Lar",
-  "palavra": "organizador cozinha",
-  "categoria": "Cozinha",
-  "pontos": 167.94882277887044,
-  "bonus_tendencia": 0.0,
-  "numero": 213,
-  "legenda": "📡 O radar apitou!\n\n🛍️ Suporte Porta Ovos Rolante 4 Andares Plástico Durável Organizador de Geladeira 30 Ovos\n\n💸 De R$ 45,10 por R$ 13,98 (69% OFF)\n⭐ 4.8 • +4313 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 213 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 213,
