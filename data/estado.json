@@ -1,5 +1,5 @@
 {
- "contador": 211,
+ "contador": 212,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -338,8 +338,8 @@
    "numero": 63
   },
   "58254975674": {
-   "data": "2026-10-13T09:41:46.502823-03:00",
-   "numero": 64
+   "data": "2026-12-04T05:44:20.951640-03:00",
+   "numero": 212
   },
   "22994809836": {
    "data": "2026-10-13T12:35:00.554423-03:00",
@@ -1637,6 +1637,10 @@
    {
     "data": "2026-10-13T09:41:46.502811-03:00",
     "preco": 11.99
+   },
+   {
+    "data": "2026-12-04T05:44:20.951625-03:00",
+    "preco": 12.0
    }
   ],
   "22994809836": [
@@ -2380,8 +2384,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "58254975674",
+  "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
+  "preco": 12.0,
+  "preco_original": 32.43,
+  "desconto": 63,
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82620-mkjr5fqpg26e40",
+  "link": "https://s.shopee.com.br/5qAE4izDrZ",
+  "link_produto": "https://shopee.com.br/product/375201738/58254975674",
+  "vendas": 11623,
+  "nota": 4.8,
+  "loja": "LUCKY BAZAR",
+  "palavra": "maquiagem",
+  "categoria": "Beleza",
+  "pontos": 186.2143545490478,
+  "bonus_tendencia": 20.7,
+  "numero": 212,
+  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural ,…\n\n💸 De R$ 32,43 por R$ 12,00 (63% OFF)\n⭐ 4.8 • +11623 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 212 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 212,
+   "id": "58254975674",
+   "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
+   "preco": 12.0,
+   "preco_original": 32.43,
+   "desconto": 63,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82620-mkjr5fqpg26e40",
+   "link": "https://s.shopee.com.br/5qAE4izDrZ",
+   "categoria": "Beleza"
+  },
   {
    "numero": 211,
    "id": "52069294000",
@@ -4570,17 +4604,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxv4vayy4wcf28",
    "link": "https://s.shopee.com.br/8Kpx2Mxp2s",
    "categoria": "Outros"
-  },
-  {
-   "numero": 12,
-   "id": "23499025640",
-   "nome": "Bola Brinquedos com Cauda De Rolamento Automático Do Falso Recarregável Bola Inteligente Gato Interativo",
-   "preco": 13.88,
-   "preco_original": 42.06,
-   "desconto": 67,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lz-mqy706szhts7bf",
-   "link": "https://s.shopee.com.br/8V9Mq70lpW",
-   "categoria": "Pets"
   }
  ]
 }

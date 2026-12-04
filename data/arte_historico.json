@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble3",
-   "Bubble6",
-   "Bubble17"
-  ],
-  "frases": [
-   "momento autocuidado",
-   "cabe em qualquer cantinho",
-   "cheio de charme"
-  ],
-  "manchete": [
-   "o queridinho da",
-   "NECESSAIRE"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -266,5 +245,26 @@
    "DO DIA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble3",
+   "Bubble6",
+   "Bubble14"
+  ],
+  "frases": [
+   "momento autocuidado",
+   "facilita a rotina",
+   "meu favorito!"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
