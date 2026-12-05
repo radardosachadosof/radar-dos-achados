@@ -163,7 +163,11 @@
   },
   "23993270251": {
    "data": "2026-12-05T17:29:10.928665-03:00",
-   "numero": 215
+   "numero": 215,
+   "redes": {
+    "instagram": "18096259232212688",
+    "facebook": "1285421497997084_122126339235496709"
+   }
   },
   "22397985542": {
    "data": "2026-11-07T18:50:38.703960-03:00",
@@ -2410,26 +2414,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "23993270251",
-  "nome": "[75L] Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso. OG-121-BC",
-  "preco": 14.99,
-  "preco_original": 40.51,
-  "desconto": 63,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0am5wk2gg2v23",
-  "link": "https://s.shopee.com.br/2gDCIv5zdu",
-  "link_produto": "https://shopee.com.br/product/1195620126/23993270251",
-  "vendas": 2047,
-  "nota": 4.8,
-  "loja": "New Daily _Brasil",
-  "palavra": "organizador closet",
-  "categoria": "Outros",
-  "pontos": 174.90711036241578,
-  "bonus_tendencia": 21.9,
-  "numero": 215,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ [75L] Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade…\n\n💸 De R$ 40,51 por R$ 14,99 (63% OFF)\n⭐ 4.8 • +2047 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 215 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 215,
