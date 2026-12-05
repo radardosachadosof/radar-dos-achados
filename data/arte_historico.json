@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "coral",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble5",
-   "Bubble14",
-   "Bubble16"
-  ],
-  "frases": [
-   "tecnologia prática",
-   "fácil de usar",
-   "bem avaliado"
-  ],
-  "manchete": [
-   "seu dia mais",
-   "PRÁTICO"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "amarelo",
@@ -264,5 +241,27 @@
    "BAGUNÇA"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble12",
+   "Bubble17",
+   "Bubble2"
+  ],
+  "frases": [
+   "cozinha organizada",
+   "vale cada centavo",
+   "útil de verdade"
+  ],
+  "manchete": [
+   "vale cada",
+   "CENTAVO"
+  ],
+  "tema": "Cozinha"
  }
 ]
