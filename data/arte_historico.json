@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "amarelo",
-   "coral",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble11",
-   "Bubble13",
-   "Bubble4"
-  ],
-  "frases": [
-   "pro seu bichinho",
-   "estética de Pinterest",
-   "fofo demais"
-  ],
-  "manchete": [
-   "mimo pro seu",
-   "PET"
-  ],
-  "tema": "Pets"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "salvia",
@@ -263,5 +240,28 @@
    "CENTAVO"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "amarelo",
+   "salvia",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble15",
+   "Bubble13",
+   "Bubble20"
+  ],
+  "frases": [
+   "tudo no lugar",
+   "cabe em qualquer cantinho",
+   "cheio de charme"
+  ],
+  "manchete": [
+   "sua casa mais",
+   "ORGANIZADA"
+  ],
+  "tema": "Organização"
  }
 ]
