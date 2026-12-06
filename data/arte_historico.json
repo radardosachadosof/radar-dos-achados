@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble17",
-   "Bubble1",
-   "Bubble8"
-  ],
-  "frases": [
-   "recarregável",
-   "prático no dia a dia",
-   "cara de loja cara"
-  ],
-  "manchete": [
-   "simples e",
-   "LINDO"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia"
@@ -264,5 +243,28 @@
    "LUGAR"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "salvia",
+   "coral",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble18",
+   "Bubble16",
+   "Bubble5"
+  ],
+  "frases": [
+   "achado do dia",
+   "deixa tudo mais bonito",
+   "queridinho da Shopee"
+  ],
+  "manchete": [
+   "achadinho",
+   "DO DIA"
+  ],
+  "tema": null
  }
 ]
