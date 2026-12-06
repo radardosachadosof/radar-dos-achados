@@ -1191,7 +1191,11 @@
   },
   "58207032782": {
    "data": "2026-12-06T17:30:33.451908-03:00",
-   "numero": 217
+   "numero": 217,
+   "redes": {
+    "instagram": "18173896864471056",
+    "facebook": "1285421497997084_122126554071496709"
+   }
   }
  },
  "precos": {
@@ -2438,26 +2442,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58207032782",
-  "nome": "Mochila Térmica 30L para Camping e Piquenique Bolsa Térmica Grande com Bolsos Laterais Ideal para Praia e Viagem",
-  "preco": 42.99,
-  "preco_original": 138.68,
-  "desconto": 69,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mtf5wt5s658o7e",
-  "link": "https://s.shopee.com.br/3VmOVfusMj",
-  "link_produto": "https://shopee.com.br/product/1658947107/58207032782",
-  "vendas": 3659,
-  "nota": 4.8,
-  "loja": "RON CHANG",
-  "palavra": "mochila",
-  "categoria": "Outros",
-  "pontos": 193.84383939395894,
-  "bonus_tendencia": 28.0,
-  "numero": 217,
-  "legenda": "✨ Achadinho do dia!\n\n🛍️ Mochila Térmica 30L para Camping e Piquenique Bolsa Térmica Grande com Bolsos Laterais…\n\n💸 De R$ 138,68 por R$ 42,99 (69% OFF)\n⭐ 4.8 • +3659 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 217 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 217,
