@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "salvia",
-   "amarelo",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble6",
-   "Bubble15",
-   "Bubble3"
-  ],
-  "frases": [
-   "aço inox resistente",
-   "vale cada centavo",
-   "ótimo pra presentear"
-  ],
-  "manchete": [
-   "sua cozinha mais",
-   "PRÁTICA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -261,6 +238,30 @@
   "manchete": [
    "sua casa mais",
    "ORGANIZADA"
+  ],
+  "tema": "Organização"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "rosa",
+   "coral",
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble6",
+   "Bubble14",
+   "Bubble1"
+  ],
+  "frases": [
+   "fecha bem",
+   "fofo demais",
+   "bem avaliado"
+  ],
+  "manchete": [
+   "tudo no",
+   "LUGAR"
   ],
   "tema": "Organização"
  }
