@@ -1183,7 +1183,11 @@
   },
   "49108107903": {
    "data": "2026-12-05T23:20:35.793885-03:00",
-   "numero": 216
+   "numero": 216,
+   "redes": {
+    "instagram": "18653793031061499",
+    "facebook": "1285421497997084_122126386659496709"
+   }
   }
  },
  "precos": {
@@ -2424,26 +2428,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "49108107903",
-  "nome": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth",
-  "preco": 79.9,
-  "preco_original": 159.8,
-  "desconto": 50,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
-  "link": "https://s.shopee.com.br/1qe5Ir5F1K",
-  "link_produto": "https://shopee.com.br/product/528261467/49108107903",
-  "vendas": 6456,
-  "nota": 4.9,
-  "loja": "EM CASA ENCONTRA",
-  "palavra": "organizador cozinha",
-  "categoria": "Cozinha",
-  "pontos": 155.93280513398793,
-  "bonus_tendencia": 20.4,
-  "numero": 216,
-  "legenda": "✨ Achadinho do dia!\n\n🛍️ Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth\n\n💸 De R$ 159,80 por R$ 79,90 (50% OFF)\n⭐ 4.9 • +6456 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 216 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 216,
