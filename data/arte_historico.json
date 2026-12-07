@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble20",
-   "Bubble14",
-   "Bubble9"
-  ],
-  "frases": [
-   "me cuido, me amo",
-   "design minimalista",
-   "amei demais"
-  ],
-  "manchete": [
-   "o queridinho da",
-   "NECESSAIRE"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -266,5 +245,28 @@
    "DO DIA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "salvia",
+   "amarelo",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble17",
+   "Bubble8",
+   "Bubble4"
+  ],
+  "frases": [
+   "me cuido, me amo",
+   "fácil de usar",
+   "amei demais"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
