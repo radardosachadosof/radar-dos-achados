@@ -555,7 +555,11 @@
   },
   "23592798319": {
    "data": "2026-12-08T20:33:15.138299-03:00",
-   "numero": 220
+   "numero": 220,
+   "redes": {
+    "instagram": "17901822603456707",
+    "facebook": "1285421497997084_122127009681496709"
+   }
   },
   "58201876118": {
    "data": "2026-10-21T15:50:36.115752-03:00",
@@ -2460,26 +2464,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "23592798319",
-  "nome": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
-  "preco": 13.99,
-  "preco_original": 32.53,
-  "desconto": 57,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-ms990bs5pmo485",
-  "link": "https://s.shopee.com.br/3g5ohsrmgh",
-  "link_produto": "https://shopee.com.br/product/518270617/23592798319",
-  "vendas": 8248,
-  "nota": 4.9,
-  "loja": "OnShopComercio",
-  "palavra": "organizador closet",
-  "categoria": "Outros",
-  "pontos": 176.3794934262897,
-  "bonus_tendencia": 21.4,
-  "numero": 220,
-  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade…\n\n💸 De R$ 32,53 por R$ 13,99 (57% OFF)\n⭐ 4.9 • +8248 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 220 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 220,
