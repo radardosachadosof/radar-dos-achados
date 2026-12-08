@@ -1,5 +1,5 @@
 {
- "contador": 218,
+ "contador": 219,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -914,12 +914,8 @@
    }
   },
   "22497773735": {
-   "data": "2026-10-31T18:33:42.524304-03:00",
-   "numero": 152,
-   "redes": {
-    "instagram": "18105389546529575",
-    "facebook": "1285421497997084_122117231541496709"
-   }
+   "data": "2026-12-07T22:59:33.688662-03:00",
+   "numero": 219
   },
   "58205941305": {
    "data": "2026-11-01T03:03:59.897000-03:00",
@@ -2237,6 +2233,10 @@
    {
     "data": "2026-10-31T18:33:42.524293-03:00",
     "preco": 109.99
+   },
+   {
+    "data": "2026-12-07T22:59:33.688652-03:00",
+    "preco": 109.98
    }
   ],
   "58205941305": [
@@ -2456,8 +2456,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "22497773735",
+  "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+  "preco": 109.98,
+  "preco_original": 297.24,
+  "desconto": 63,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+  "link": "https://s.shopee.com.br/5LE2h2ntdt",
+  "link_produto": "https://shopee.com.br/product/1345043704/22497773735",
+  "vendas": 5631,
+  "nota": 5.0,
+  "loja": "Romantic Crown 02",
+  "palavra": "mochila",
+  "categoria": "Outros",
+  "pontos": 180.25825781397793,
+  "bonus_tendencia": 25.8,
+  "numero": 219,
+  "legenda": "💥 Oferta fresquinha!\n\n🛍️ ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável…\n\n💸 De R$ 297,24 por R$ 109,98 (63% OFF)\n⭐ 5.0 • +5631 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 219 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 219,
+   "id": "22497773735",
+   "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+   "preco": 109.98,
+   "preco_original": 297.24,
+   "desconto": 63,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+   "link": "https://s.shopee.com.br/5LE2h2ntdt",
+   "categoria": "Outros"
+  },
   {
    "numero": 218,
    "id": "58217239146",
@@ -4645,17 +4675,6 @@
    "desconto": 61,
    "imagem": "https://cf.shopee.com.br/file/sg-11134207-825ab-mr9l65fd66mkf6",
    "link": "https://s.shopee.com.br/3g4BDSqFmx",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 19,
-   "id": "28592498411",
-   "nome": "Bolsa Mochila Saco Modelo Liso Para Academia E Passeios Material Impermeável Resistente Unissex",
-   "preco": 32.37,
-   "preco_original": 107.9,
-   "desconto": 70,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbaddi3rfutc8",
-   "link": "https://s.shopee.com.br/20vwlATOw3",
    "categoria": "Outros"
   }
  ]

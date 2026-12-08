@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble16",
-   "Bubble13",
-   "Bubble21"
-  ],
-  "frases": [
-   "prende com ímã",
-   "cabe em qualquer cantinho",
-   "cheio de charme"
-  ],
-  "manchete": [
-   "o achado que",
-   "FALTAVA"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "amarelo",
@@ -268,5 +247,29 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "coral",
+   "salvia",
+   "amarelo",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble13",
+   "Bubble2",
+   "Bubble9"
+  ],
+  "frases": [
+   "recarregável",
+   "meu favorito!",
+   "lindo e funcional"
+  ],
+  "manchete": [
+   "olha que",
+   "ACHADO"
+  ],
+  "tema": null
  }
 ]
