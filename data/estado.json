@@ -915,7 +915,11 @@
   },
   "22497773735": {
    "data": "2026-12-07T22:59:33.688662-03:00",
-   "numero": 219
+   "numero": 219,
+   "redes": {
+    "instagram": "18027778364719621",
+    "facebook": "1285421497997084_122126818305496709"
+   }
   },
   "58205941305": {
    "data": "2026-11-01T03:03:59.897000-03:00",
@@ -2456,26 +2460,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "22497773735",
-  "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
-  "preco": 109.98,
-  "preco_original": 297.24,
-  "desconto": 63,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
-  "link": "https://s.shopee.com.br/5LE2h2ntdt",
-  "link_produto": "https://shopee.com.br/product/1345043704/22497773735",
-  "vendas": 5631,
-  "nota": 5.0,
-  "loja": "Romantic Crown 02",
-  "palavra": "mochila",
-  "categoria": "Outros",
-  "pontos": 180.25825781397793,
-  "bonus_tendencia": 25.8,
-  "numero": 219,
-  "legenda": "💥 Oferta fresquinha!\n\n🛍️ ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável…\n\n💸 De R$ 297,24 por R$ 109,98 (63% OFF)\n⭐ 5.0 • +5631 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 219 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 219,
