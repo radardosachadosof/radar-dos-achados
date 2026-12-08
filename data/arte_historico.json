@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "amarelo",
-   "salvia",
-   "rosa",
-   "coral"
-  ],
-  "baloes": [
-   "Bubble2",
-   "Bubble4",
-   "Bubble5"
-  ],
-  "frases": [
-   "resistente à água",
-   "lindo e funcional",
-   "simples e lindo"
-  ],
-  "manchete": [
-   "olha que",
-   "ACHADO"
-  ],
-  "tema": null
- },
- {
   "fundo": "pessego",
   "destaques": [
    "amarelo",
@@ -271,5 +247,26 @@
    "ACHADO"
   ],
   "tema": null
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble6",
+   "Bubble1",
+   "Bubble21"
+  ],
+  "frases": [
+   "organiza tudinho",
+   "design minimalista",
+   "simples e lindo"
+  ],
+  "manchete": [
+   "sua casa mais",
+   "ORGANIZADA"
+  ],
+  "tema": "Organização"
  }
 ]
