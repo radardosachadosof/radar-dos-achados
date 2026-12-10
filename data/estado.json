@@ -1207,7 +1207,11 @@
   },
   "58201517017": {
    "data": "2026-12-10T00:00:10.710489-03:00",
-   "numero": 221
+   "numero": 221,
+   "redes": {
+    "instagram": "18004836057043294",
+    "facebook": "1285421497997084_122127246513496709"
+   }
   }
  },
  "precos": {
@@ -2474,26 +2478,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58201517017",
-  "nome": "Livro Infantil Bilíngue Português Inglês Livro Interativo com Som Toque Inteligente Educativo Aprendizagem Crianças",
-  "preco": 35.63,
-  "preco_original": 98.97,
-  "desconto": 64,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mw74ufbnz8co34",
-  "link": "https://s.shopee.com.br/AUwEEX2gCy",
-  "link_produto": "https://shopee.com.br/product/1465342892/58201517017",
-  "vendas": 1573,
-  "nota": 4.9,
-  "loja": "Elitok",
-  "palavra": "brinquedo educativo",
-  "categoria": "Outros",
-  "pontos": 175.4939222440962,
-  "bonus_tendencia": 22.8,
-  "numero": 221,
-  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ Livro Infantil Bilíngue Português Inglês Livro Interativo com Som Toque Inteligente…\n\n💸 De R$ 98,97 por R$ 35,63 (64% OFF)\n⭐ 4.9 • +1573 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 221 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 221,
