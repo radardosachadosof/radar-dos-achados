@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "amarelo",
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble18",
-   "Bubble19",
-   "Bubble1"
-  ],
-  "frases": [
-   "facilita o preparo",
-   "deixa tudo mais bonito",
-   "bem avaliado"
-  ],
-  "manchete": [
-   "sua cozinha mais",
-   "PRÁTICA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -268,5 +245,28 @@
    "ORGANIZADA"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia",
+   "coral",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble16",
+   "Bubble19",
+   "Bubble18"
+  ],
+  "frases": [
+   "perfeito pro dia a dia",
+   "estética de Pinterest",
+   "ótimo pra presentear"
+  ],
+  "manchete": [
+   "simples e",
+   "LINDO"
+  ],
+  "tema": null
  }
 ]
