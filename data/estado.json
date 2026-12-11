@@ -1215,7 +1215,11 @@
   },
   "18199529292": {
    "data": "2026-12-11T02:52:17.378002-03:00",
-   "numero": 222
+   "numero": 222,
+   "redes": {
+    "instagram": "18025231856734459",
+    "facebook": "1285421497997084_122127477141496709"
+   }
   }
  },
  "precos": {
@@ -2488,26 +2492,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "18199529292",
-  "nome": "BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144",
-  "preco": 17.99,
-  "preco_original": 59.97,
-  "desconto": 70,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
-  "link": "https://s.shopee.com.br/2gDOTFOe65",
-  "link_produto": "https://shopee.com.br/product/378105312/18199529292",
-  "vendas": 2379,
-  "nota": 4.8,
-  "loja": "EssencialBaby",
-  "palavra": "luminaria led",
-  "categoria": "Outros",
-  "pontos": 178.37486375981717,
-  "bonus_tendencia": 14.9,
-  "numero": 222,
-  "legenda": "✨ Achadinho do dia!\n\n🛍️ BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144\n\n💸 De R$ 59,97 por R$ 17,99 (70% OFF)\n⭐ 4.8 • +2379 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 222 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 222,
