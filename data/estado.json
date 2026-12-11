@@ -1,5 +1,5 @@
 {
- "contador": 221,
+ "contador": 222,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1212,6 +1212,10 @@
     "instagram": "18004836057043294",
     "facebook": "1285421497997084_122127246513496709"
    }
+  },
+  "18199529292": {
+   "data": "2026-12-11T02:52:17.378002-03:00",
+   "numero": 222
   }
  },
  "precos": {
@@ -2476,10 +2480,46 @@
     "data": "2026-12-10T00:00:10.710480-03:00",
     "preco": 35.63
    }
+  ],
+  "18199529292": [
+   {
+    "data": "2026-12-11T02:52:17.377990-03:00",
+    "preco": 17.99
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "18199529292",
+  "nome": "BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144",
+  "preco": 17.99,
+  "preco_original": 59.97,
+  "desconto": 70,
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
+  "link": "https://s.shopee.com.br/2gDOTFOe65",
+  "link_produto": "https://shopee.com.br/product/378105312/18199529292",
+  "vendas": 2379,
+  "nota": 4.8,
+  "loja": "EssencialBaby",
+  "palavra": "luminaria led",
+  "categoria": "Outros",
+  "pontos": 178.37486375981717,
+  "bonus_tendencia": 14.9,
+  "numero": 222,
+  "legenda": "✨ Achadinho do dia!\n\n🛍️ BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144\n\n💸 De R$ 59,97 por R$ 17,99 (70% OFF)\n⭐ 4.8 • +2379 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 222 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 222,
+   "id": "18199529292",
+   "nome": "BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144",
+   "preco": 17.99,
+   "preco_original": 59.97,
+   "desconto": 70,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
+   "link": "https://s.shopee.com.br/2gDOTFOe65",
+   "categoria": "Outros"
+  },
   {
    "numero": 221,
    "id": "58201517017",
@@ -4667,17 +4707,6 @@
    "desconto": 64,
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mqy9yaulsqvb79",
    "link": "https://s.shopee.com.br/7KxUc6hkfc",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 22,
-   "id": "57653356201",
-   "nome": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-   "preco": 29.99,
-   "preco_original": 99.97,
-   "desconto": 70,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mrsse4s2xt6s68",
-   "link": "https://s.shopee.com.br/3qNbPlpcRy",
    "categoria": "Outros"
   }
  ]

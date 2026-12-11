@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "coral"
-  ],
-  "baloes": [
-   "Bubble15",
-   "Bubble17",
-   "Bubble12"
-  ],
-  "frases": [
-   "queridinho da Shopee",
-   "estética de Pinterest",
-   "achado do dia"
-  ],
-  "manchete": [
-   "pra facilitar sua",
-   "ROTINA"
-  ],
-  "tema": null
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -266,6 +244,29 @@
   "manchete": [
    "simples e",
    "LINDO"
+  ],
+  "tema": null
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "coral"
+  ],
+  "baloes": [
+   "Bubble8",
+   "Bubble4",
+   "Bubble20"
+  ],
+  "frases": [
+   "luz de LED",
+   "prático no dia a dia",
+   "cara de loja cara"
+  ],
+  "manchete": [
+   "vale cada",
+   "CENTAVO"
   ],
   "tema": null
  }
