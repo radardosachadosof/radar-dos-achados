@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble21",
-   "Bubble13",
-   "Bubble11"
-  ],
-  "frases": [
-   "luz de LED",
-   "perfeito pro dia a dia",
-   "fácil de usar"
-  ],
-  "manchete": [
-   "achadinho",
-   "DO DIA"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia"
@@ -269,5 +246,27 @@
    "CENTAVO"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble15",
+   "Bubble11",
+   "Bubble13"
+  ],
+  "frases": [
+   "momento autocuidado",
+   "útil de verdade",
+   "cheio de charme"
+  ],
+  "manchete": [
+   "pra facilitar sua",
+   "ROTINA"
+  ],
+  "tema": "Beleza"
  }
 ]

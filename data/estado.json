@@ -1,5 +1,5 @@
 {
- "contador": 222,
+ "contador": 223,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -250,12 +250,8 @@
    "numero": 44
   },
   "21235699753": {
-   "data": "2026-11-08T14:55:56.452195-03:00",
-   "numero": 170,
-   "redes": {
-    "instagram": "18096027158677816",
-    "facebook": "1285421497997084_122119662597496709"
-   }
+   "data": "2026-12-12T02:53:17.575563-03:00",
+   "numero": 223
   },
   "20999566854": {
    "data": "2026-10-09T15:32:46.780572-03:00",
@@ -1575,6 +1571,10 @@
    {
     "data": "2026-11-08T14:55:56.452182-03:00",
     "preco": 19.99
+   },
+   {
+    "data": "2026-12-12T02:53:17.575552-03:00",
+    "preco": 21.99
    }
   ],
   "20999566854": [
@@ -2492,8 +2492,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "21235699753",
+  "nome": "Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes Profissionais Suaves",
+  "preco": 21.99,
+  "preco_original": 59.43,
+  "desconto": 63,
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6bx6xsx71f2",
+  "link": "https://s.shopee.com.br/2LaY4nLsKc",
+  "link_produto": "https://shopee.com.br/product/711418084/21235699753",
+  "vendas": 33579,
+  "nota": 4.8,
+  "loja": "fadvan.br",
+  "palavra": "maquiagem",
+  "categoria": "Beleza",
+  "pontos": 186.99325412248555,
+  "bonus_tendencia": 26.1,
+  "numero": 223,
+  "legenda": "📡 O radar apitou!\n\n🛍️ Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes…\n\n💸 De R$ 59,43 por R$ 21,99 (63% OFF)\n⭐ 4.8 • +33579 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 223 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 223,
+   "id": "21235699753",
+   "nome": "Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes Profissionais Suaves",
+   "preco": 21.99,
+   "preco_original": 59.43,
+   "desconto": 63,
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6bx6xsx71f2",
+   "link": "https://s.shopee.com.br/2LaY4nLsKc",
+   "categoria": "Outros"
+  },
   {
    "numero": 222,
    "id": "18199529292",
@@ -4681,17 +4711,6 @@
    "desconto": 68,
    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlr77latlix1d9",
    "link": "https://s.shopee.com.br/AKb7P5yKg3",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 23,
-   "id": "58206939329",
-   "nome": "KIT CESTOS ORGANIZADOR CESTINHO MULTIUSO GAVETA ESCRITORIO CLINICA",
-   "preco": 10.89,
-   "preco_original": 30.25,
-   "desconto": 64,
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mqy9yaulsqvb79",
-   "link": "https://s.shopee.com.br/7KxUc6hkfc",
    "categoria": "Outros"
   }
  ]
