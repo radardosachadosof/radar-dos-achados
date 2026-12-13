@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble3",
-   "Bubble6",
-   "Bubble14"
-  ],
-  "frases": [
-   "momento autocuidado",
-   "facilita a rotina",
-   "meu favorito!"
-  ],
-  "manchete": [
-   "o queridinho da",
-   "NECESSAIRE"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -268,5 +247,28 @@
    "ROTINA"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "rosa",
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble14",
+   "Bubble2",
+   "Bubble12"
+  ],
+  "frases": [
+   "facilita o preparo",
+   "cabe em qualquer cantinho",
+   "vale cada centavo"
+  ],
+  "manchete": [
+   "cozinhar ficou mais",
+   "FÁCIL"
+  ],
+  "tema": "Cozinha"
  }
 ]
