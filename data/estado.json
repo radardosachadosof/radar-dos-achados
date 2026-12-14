@@ -1,5 +1,5 @@
 {
- "contador": 224,
+ "contador": 225,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -382,8 +382,8 @@
    "numero": 71
   },
   "20797868953": {
-   "data": "2026-10-14T18:42:18.303079-03:00",
-   "numero": 72
+   "data": "2026-12-14T00:46:32.562804-03:00",
+   "numero": 225
   },
   "55666184367": {
    "data": "2026-11-20T17:19:09.110204-03:00",
@@ -1765,6 +1765,10 @@
    {
     "data": "2026-10-14T18:42:18.303069-03:00",
     "preco": 60.0
+   },
+   {
+    "data": "2026-12-14T00:46:32.562791-03:00",
+    "preco": 53.97
    }
   ],
   "55666184367": [
@@ -2504,8 +2508,39 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "20797868953",
+  "nome": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+  "preco": 53.97,
+  "preco_original": 163.55,
+  "desconto": 67,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+  "link": "https://s.shopee.com.br/3qPQj22E7t",
+  "link_produto": "https://shopee.com.br/product/771750144/20797868953",
+  "vendas": 4113,
+  "nota": 4.6,
+  "loja": "DonaLarana_Casa",
+  "palavra": "organizador closet",
+  "categoria": "Outros",
+  "pontos": 175.56326592769025,
+  "bonus_tendencia": 17.0,
+  "baixou_de": 60.0,
+  "numero": 225,
+  "legenda": "🚨 Achado detectado no radar!\n\n🛍️ Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal\n\n📉 BAIXOU! Estava R$ 60,00\n💸 De R$ 163,55 por R$ 53,97 (67% OFF)\n⭐ 4.6 • +4113 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 225 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 225,
+   "id": "20797868953",
+   "nome": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+   "preco": 53.97,
+   "preco_original": 163.55,
+   "desconto": 67,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+   "link": "https://s.shopee.com.br/3qPQj22E7t",
+   "categoria": "Outros"
+  },
   {
    "numero": 224,
    "id": "55057204520",
@@ -4693,17 +4728,6 @@
    "desconto": 60,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
    "link": "https://s.shopee.com.br/1gJ9TlMSx0",
-   "categoria": "Cozinha"
-  },
-  {
-   "numero": 25,
-   "id": "22694204664",
-   "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
-   "preco": 29.98,
-   "preco_original": 99.93,
-   "desconto": 70,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
-   "link": "https://s.shopee.com.br/AKb6BcaarD",
    "categoria": "Cozinha"
   }
  ]

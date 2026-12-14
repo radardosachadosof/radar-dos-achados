@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble4",
-   "Bubble16",
-   "Bubble19"
-  ],
-  "frases": [
-   "organiza tudinho",
-   "cara de loja cara",
-   "design minimalista"
-  ],
-  "manchete": [
-   "adeus,",
-   "BAGUNÇA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "creme",
   "destaques": [
    "rosa",
@@ -270,5 +249,29 @@
    "FÁCIL"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "coral",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble3",
+   "Bubble19",
+   "Bubble6"
+  ],
+  "frases": [
+   "leva pra qualquer lugar",
+   "bem avaliado",
+   "facilita a rotina"
+  ],
+  "manchete": [
+   "adeus,",
+   "BAGUNÇA"
+  ],
+  "tema": "Organização"
  }
 ]
