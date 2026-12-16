@@ -1,5 +1,5 @@
 {
- "contador": 225,
+ "contador": 226,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1228,6 +1228,10 @@
     "instagram": "18025231856734459",
     "facebook": "1285421497997084_122127477141496709"
    }
+  },
+  "18399868455": {
+   "data": "2026-12-16T02:56:55.364196-03:00",
+   "numero": 226
   }
  },
  "precos": {
@@ -2510,10 +2514,46 @@
     "data": "2026-12-11T02:52:17.377990-03:00",
     "preco": 17.99
    }
+  ],
+  "18399868455": [
+   {
+    "data": "2026-12-16T02:56:55.364185-03:00",
+    "preco": 15.5
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "18399868455",
+  "nome": "Bola de rolamento automática, brinquedo interativo para filhotes, treinamento elétrico para cães",
+  "preco": 15.5,
+  "preco_original": 45.59,
+  "desconto": 66,
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxx-mcbya38s6fzl91",
+  "link": "https://s.shopee.com.br/6fjdsdKEQu",
+  "link_produto": "https://shopee.com.br/product/1343438067/18399868455",
+  "vendas": 4087,
+  "nota": 4.8,
+  "loja": "BoaBoaa",
+  "palavra": "acessorios pet",
+  "categoria": "Pets",
+  "pontos": 180.6279038561625,
+  "bonus_tendencia": 21.2,
+  "numero": 226,
+  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ Bola de rolamento automática, brinquedo interativo para filhotes, treinamento elétrico…\n\n💸 De R$ 45,59 por R$ 15,50 (66% OFF)\n⭐ 4.8 • +4087 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 226 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 226,
+   "id": "18399868455",
+   "nome": "Bola de rolamento automática, brinquedo interativo para filhotes, treinamento elétrico para cães",
+   "preco": 15.5,
+   "preco_original": 45.59,
+   "desconto": 66,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxx-mcbya38s6fzl91",
+   "link": "https://s.shopee.com.br/6fjdsdKEQu",
+   "categoria": "Outros"
+  },
   {
    "numero": 225,
    "id": "20797868953",
@@ -4702,17 +4742,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgrz903d9d6v03",
    "link": "https://s.shopee.com.br/9APAbfOvgA",
    "categoria": "Outros"
-  },
-  {
-   "numero": 26,
-   "id": "52658057285",
-   "nome": "ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo",
-   "preco": 79.98,
-   "preco_original": 199.95,
-   "desconto": 60,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
-   "link": "https://s.shopee.com.br/1gJ9TlMSx0",
-   "categoria": "Cozinha"
   }
  ]
 }

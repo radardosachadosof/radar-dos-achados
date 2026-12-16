@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble12",
-   "Bubble17",
-   "Bubble2"
-  ],
-  "frases": [
-   "cozinha organizada",
-   "vale cada centavo",
-   "útil de verdade"
-  ],
-  "manchete": [
-   "vale cada",
-   "CENTAVO"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "amarelo",
@@ -273,5 +251,28 @@
    "BAGUNÇA"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "coral",
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble20",
+   "Bubble21",
+   "Bubble4"
+  ],
+  "frases": [
+   "seu pet vai amar",
+   "amei demais",
+   "queridinho da Shopee"
+  ],
+  "manchete": [
+   "seu pet vai",
+   "AMAR"
+  ],
+  "tema": "Pets"
  }
 ]
