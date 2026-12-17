@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "rosa",
-   "coral",
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble6",
-   "Bubble14",
-   "Bubble1"
-  ],
-  "frases": [
-   "fecha bem",
-   "fofo demais",
-   "bem avaliado"
-  ],
-  "manchete": [
-   "tudo no",
-   "LUGAR"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "salvia",
@@ -274,5 +250,26 @@
    "LINDA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble14",
+   "Bubble1",
+   "Bubble16"
+  ],
+  "frases": [
+   "pro seu bichinho",
+   "perfeito pro dia a dia",
+   "estética de Pinterest"
+  ],
+  "manchete": [
+   "achadinho pro seu",
+   "BICHINHO"
+  ],
+  "tema": "Pets"
  }
 ]

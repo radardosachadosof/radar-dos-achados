@@ -1,5 +1,5 @@
 {
- "contador": 227,
+ "contador": 228,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -234,12 +234,8 @@
    "numero": 41
   },
   "23592921540": {
-   "data": "2026-11-08T19:04:44.038691-03:00",
-   "numero": 171,
-   "redes": {
-    "instagram": "17967460044236794",
-    "facebook": "1285421497997084_122119705431496709"
-   }
+   "data": "2026-12-17T14:55:22.379423-03:00",
+   "numero": 228
   },
   "58254641333": {
    "data": "2026-10-08T21:42:54.568382-03:00",
@@ -1569,6 +1565,10 @@
    {
     "data": "2026-11-08T19:04:44.038680-03:00",
     "preco": 13.59
+   },
+   {
+    "data": "2026-12-17T14:55:22.379410-03:00",
+    "preco": 14.99
    }
   ],
   "58254641333": [
@@ -2530,8 +2530,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "23592921540",
+  "nome": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
+  "preco": 14.99,
+  "preco_original": 39.45,
+  "desconto": 62,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
+  "link": "https://s.shopee.com.br/9V3t4ACpNC",
+  "link_produto": "https://shopee.com.br/product/1049584869/23592921540",
+  "vendas": 3874,
+  "nota": 4.9,
+  "loja": "GINKGO ECOMMERCE",
+  "palavra": "acessorios pet",
+  "categoria": "Pets",
+  "pontos": 175.40502316474357,
+  "bonus_tendencia": 18.8,
+  "numero": 228,
+  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet…\n\n💸 De R$ 39,45 por R$ 14,99 (62% OFF)\n⭐ 4.9 • +3874 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 228 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 228,
+   "id": "23592921540",
+   "nome": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
+   "preco": 14.99,
+   "preco_original": 39.45,
+   "desconto": 62,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
+   "link": "https://s.shopee.com.br/9V3t4ACpNC",
+   "categoria": "Pets"
+  },
   {
    "numero": 227,
    "id": "23698853317",
@@ -4720,17 +4750,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1oj54hqshjlc0",
    "link": "https://s.shopee.com.br/gQdU7BjZ2",
    "categoria": "Beleza"
-  },
-  {
-   "numero": 28,
-   "id": "23993270251",
-   "nome": "[75L] Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso. OG-121-BC",
-   "preco": 14.99,
-   "preco_original": 40.51,
-   "desconto": 63,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0am5wk2gg2v23",
-   "link": "https://s.shopee.com.br/9V21DChLR5",
-   "categoria": "Outros"
   }
  ]
 }
