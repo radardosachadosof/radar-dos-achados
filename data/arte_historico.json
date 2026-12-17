@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "amarelo",
-   "salvia",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble15",
-   "Bubble13",
-   "Bubble20"
-  ],
-  "frases": [
-   "tudo no lugar",
-   "cabe em qualquer cantinho",
-   "cheio de charme"
-  ],
-  "manchete": [
-   "sua casa mais",
-   "ORGANIZADA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "creme",
   "destaques": [
    "rosa",
@@ -274,5 +251,28 @@
    "AMAR"
   ],
   "tema": "Pets"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "amarelo",
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble11",
+   "Bubble5",
+   "Bubble15"
+  ],
+  "frases": [
+   "cozinha organizada",
+   "deixa tudo mais bonito",
+   "simples e lindo"
+  ],
+  "manchete": [
+   "pra deixar a cozinha",
+   "LINDA"
+  ],
+  "tema": "Cozinha"
  }
 ]
