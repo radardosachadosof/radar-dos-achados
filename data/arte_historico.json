@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "salvia",
-   "coral",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble18",
-   "Bubble16",
-   "Bubble5"
-  ],
-  "frases": [
-   "achado do dia",
-   "deixa tudo mais bonito",
-   "queridinho da Shopee"
-  ],
-  "manchete": [
-   "achadinho",
-   "DO DIA"
-  ],
-  "tema": null
- },
- {
   "fundo": "pessego",
   "destaques": [
    "salvia",
@@ -271,5 +248,29 @@
    "BICHINHO"
   ],
   "tema": "Pets"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "coral",
+   "salvia",
+   "rosa",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble6",
+   "Bubble9",
+   "Bubble13"
+  ],
+  "frases": [
+   "organiza tudinho",
+   "achado do dia",
+   "meu favorito!"
+  ],
+  "manchete": [
+   "organizar ficou",
+   "FÁCIL"
+  ],
+  "tema": "Organização"
  }
 ]
