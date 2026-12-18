@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble6",
-   "Bubble1",
-   "Bubble21"
-  ],
-  "frases": [
-   "organiza tudinho",
-   "design minimalista",
-   "simples e lindo"
-  ],
-  "manchete": [
-   "sua casa mais",
-   "ORGANIZADA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia",
@@ -267,6 +246,29 @@
   "manchete": [
    "tecnologia que",
    "FACILITA"
+  ],
+  "tema": "Tecnologia"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble1",
+   "Bubble3",
+   "Bubble16"
+  ],
+  "frases": [
+   "recarregável",
+   "lindo e funcional",
+   "bem avaliado"
+  ],
+  "manchete": [
+   "você precisa",
+   "DISSO"
   ],
   "tema": "Tecnologia"
  }
