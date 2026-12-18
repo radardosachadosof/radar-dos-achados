@@ -495,7 +495,11 @@
   },
   "58251693883": {
    "data": "2026-12-18T02:22:37.589560-03:00",
-   "numero": 230
+   "numero": 230,
+   "redes": {
+    "instagram": "18081839489742602",
+    "facebook": "1285421497997084_122128891611496709"
+   }
   },
   "23498554140": {
    "data": "2026-10-19T21:55:45.404745-03:00",
@@ -2542,26 +2546,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58251693883",
-  "nome": "Watersy Garrafa Térmica Portátil 532ml Aço Inox Sem BPA Presente para Viagem Trabalho",
-  "preco": 28.89,
-  "preco_original": 65.66,
-  "desconto": 56,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
-  "link": "https://s.shopee.com.br/1W1bX78FY8",
-  "link_produto": "https://shopee.com.br/product/472202601/58251693883",
-  "vendas": 3514,
-  "nota": 5.0,
-  "loja": "Watersy Oficial",
-  "palavra": "garrafa termica",
-  "categoria": "Cozinha",
-  "pontos": 172.85696809849648,
-  "bonus_tendencia": 22.6,
-  "numero": 230,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ Watersy Garrafa Térmica Portátil 532ml Aço Inox Sem BPA Presente para Viagem Trabalho\n\n💸 De R$ 65,66 por R$ 28,89 (56% OFF)\n⭐ 5.0 • +3514 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 230 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 230,
