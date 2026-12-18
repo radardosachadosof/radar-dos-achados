@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "coral",
-   "salvia",
-   "amarelo",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble13",
-   "Bubble2",
-   "Bubble9"
-  ],
-  "frases": [
-   "recarregável",
-   "meu favorito!",
-   "lindo e funcional"
-  ],
-  "manchete": [
-   "olha que",
-   "ACHADO"
-  ],
-  "tema": null
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -270,5 +246,28 @@
    "COZINHA PEDIU"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "rosa",
+   "coral",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble2",
+   "Bubble12",
+   "Bubble11"
+  ],
+  "frases": [
+   "leva pra todo lado",
+   "útil de verdade",
+   "prático no dia a dia"
+  ],
+  "manchete": [
+   "tecnologia que",
+   "FACILITA"
+  ],
+  "tema": "Tecnologia"
  }
 ]
