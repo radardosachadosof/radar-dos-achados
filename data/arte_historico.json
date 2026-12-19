@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble15",
-   "Bubble11",
-   "Bubble13"
-  ],
-  "frases": [
-   "momento autocuidado",
-   "útil de verdade",
-   "cheio de charme"
-  ],
-  "manchete": [
-   "pra facilitar sua",
-   "ROTINA"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -270,5 +248,26 @@
    "LINDA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble18",
+   "Bubble21",
+   "Bubble11"
+  ],
+  "frases": [
+   "me cuido, me amo",
+   "cabe em qualquer cantinho",
+   "simples e lindo"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
