@@ -1255,7 +1255,11 @@
   },
   "45963749827": {
    "data": "2026-12-19T14:04:15.076491-03:00",
-   "numero": 234
+   "numero": 234,
+   "redes": {
+    "instagram": "17909520459607425",
+    "facebook": "1285421497997084_122129197047496709"
+   }
   }
  },
  "precos": {
@@ -2582,26 +2586,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "45963749827",
-  "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-  "preco": 34.99,
-  "preco_original": 69.98,
-  "desconto": 50,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-  "link": "https://s.shopee.com.br/7fcEsRkm1u",
-  "link_produto": "https://shopee.com.br/product/1350045638/45963749827",
-  "vendas": 9869,
-  "nota": 5.0,
-  "loja": "Romantic.Crown.07",
-  "palavra": "garrafa termica",
-  "categoria": "Cozinha",
-  "pontos": 173.66036681505884,
-  "bonus_tendencia": 25.1,
-  "numero": 234,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa…\n\n💸 De R$ 69,98 por R$ 34,99 (50% OFF)\n⭐ 5.0 • +9869 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 234 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 234,
