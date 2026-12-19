@@ -1,5 +1,5 @@
 {
- "contador": 232,
+ "contador": 233,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1014,12 +1014,8 @@
    }
   },
   "22293575369": {
-   "data": "2026-11-15T03:31:33.303564-03:00",
-   "numero": 181,
-   "redes": {
-    "instagram": "18121713737006092",
-    "facebook": "1285421497997084_122121446751496709"
-   }
+   "data": "2026-12-19T02:11:25.532920-03:00",
+   "numero": 233
   },
   "58270107598": {
    "data": "2026-11-16T19:01:33.775895-03:00",
@@ -2391,6 +2387,10 @@
    {
     "data": "2026-11-15T03:31:33.303554-03:00",
     "preco": 11.99
+   },
+   {
+    "data": "2026-12-19T02:11:25.532908-03:00",
+    "preco": 11.99
    }
   ],
   "58270107598": [
@@ -2568,8 +2568,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "22293575369",
+  "nome": "Mascara De Cilios Melu Ruby Rose Rimel Peel Off Alta Fixação-14.5g",
+  "preco": 11.99,
+  "preco_original": 39.97,
+  "desconto": 70,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
+  "link": "https://s.shopee.com.br/8KrvfuBIUZ",
+  "link_produto": "https://shopee.com.br/product/488948242/22293575369",
+  "vendas": 9363,
+  "nota": 4.9,
+  "loja": "AAB Mega Compras",
+  "palavra": "maquiagem",
+  "categoria": "Beleza",
+  "pontos": 182.62481399902114,
+  "bonus_tendencia": 18.2,
+  "numero": 233,
+  "legenda": "✨ Achadinho do dia!\n\n🛍️ Mascara De Cilios Melu Ruby Rose Rimel Peel Off Alta Fixação-14.5g\n\n💸 De R$ 39,97 por R$ 11,99 (70% OFF)\n⭐ 4.9 • +9363 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 233 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 233,
+   "id": "22293575369",
+   "nome": "Mascara De Cilios Melu Ruby Rose Rimel Peel Off Alta Fixação-14.5g",
+   "preco": 11.99,
+   "preco_original": 39.97,
+   "desconto": 70,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
+   "link": "https://s.shopee.com.br/8KrvfuBIUZ",
+   "categoria": "Beleza"
+  },
   {
    "numero": 232,
    "id": "58255159172",
@@ -4758,17 +4788,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mpo2bk4yxt6q61",
    "link": "https://s.shopee.com.br/8Kq6DFIwr5",
    "categoria": "Outros"
-  },
-  {
-   "numero": 33,
-   "id": "22094000249",
-   "nome": "Tela de proteção para cachorro ou bebê cerca para interior de casa -PROMOÇÃO! ENVIO IMEDIATO!!!",
-   "preco": 39.9,
-   "preco_original": 114.0,
-   "desconto": 65,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9qwu6didcmx3c",
-   "link": "https://s.shopee.com.br/8pmM0v9Zpl",
-   "categoria": "Pets"
   }
  ]
 }

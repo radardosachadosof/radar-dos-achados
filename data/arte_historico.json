@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia",
-   "coral",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble16",
-   "Bubble19",
-   "Bubble18"
-  ],
-  "frases": [
-   "perfeito pro dia a dia",
-   "estética de Pinterest",
-   "ótimo pra presentear"
-  ],
-  "manchete": [
-   "simples e",
-   "LINDO"
-  ],
-  "tema": null
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -271,5 +248,27 @@
    "DISSO"
   ],
   "tema": "Tecnologia"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble14",
+   "Bubble19",
+   "Bubble13"
+  ],
+  "frases": [
+   "momento autocuidado",
+   "queridinho da Shopee",
+   "ótimo pra presentear"
+  ],
+  "manchete": [
+   "me cuido,",
+   "ME AMO"
+  ],
+  "tema": "Beleza"
  }
 ]
