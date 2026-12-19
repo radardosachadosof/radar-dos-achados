@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "coral"
-  ],
-  "baloes": [
-   "Bubble8",
-   "Bubble4",
-   "Bubble20"
-  ],
-  "frases": [
-   "luz de LED",
-   "prático no dia a dia",
-   "cara de loja cara"
-  ],
-  "manchete": [
-   "vale cada",
-   "CENTAVO"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia",
@@ -270,5 +247,28 @@
    "ME AMO"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "coral"
+  ],
+  "baloes": [
+   "Bubble6",
+   "Bubble20",
+   "Bubble8"
+  ],
+  "frases": [
+   "leva pra qualquer lugar",
+   "cheio de charme",
+   "fofo demais"
+  ],
+  "manchete": [
+   "pra deixar a cozinha",
+   "LINDA"
+  ],
+  "tema": "Cozinha"
  }
 ]
