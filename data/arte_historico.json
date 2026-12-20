@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble14",
-   "Bubble2",
-   "Bubble12"
-  ],
-  "frases": [
-   "facilita o preparo",
-   "cabe em qualquer cantinho",
-   "vale cada centavo"
-  ],
-  "manchete": [
-   "cozinhar ficou mais",
-   "FÁCIL"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "creme",
   "destaques": [
    "rosa",
@@ -269,5 +246,26 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble5",
+   "Bubble1",
+   "Bubble12"
+  ],
+  "frases": [
+   "achado do dia",
+   "estética de Pinterest",
+   "facilita a rotina"
+  ],
+  "manchete": [
+   "olha que",
+   "ACHADO"
+  ],
+  "tema": null
  }
 ]
