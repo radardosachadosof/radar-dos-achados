@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "coral",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble3",
-   "Bubble19",
-   "Bubble6"
-  ],
-  "frases": [
-   "leva pra qualquer lugar",
-   "bem avaliado",
-   "facilita a rotina"
-  ],
-  "manchete": [
-   "adeus,",
-   "BAGUNÇA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "coral",
@@ -265,6 +241,29 @@
   "manchete": [
    "olha que",
    "ACHADO"
+  ],
+  "tema": null
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "rosa",
+   "coral",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble17",
+   "Bubble13",
+   "Bubble15"
+  ],
+  "frases": [
+   "resistente à água",
+   "design minimalista",
+   "cara de loja cara"
+  ],
+  "manchete": [
+   "pra facilitar sua",
+   "ROTINA"
   ],
   "tema": null
  }
