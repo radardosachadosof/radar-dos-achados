@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "amarelo",
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble11",
-   "Bubble5",
-   "Bubble15"
-  ],
-  "frases": [
-   "cozinha organizada",
-   "deixa tudo mais bonito",
-   "simples e lindo"
-  ],
-  "manchete": [
-   "pra deixar a cozinha",
-   "LINDA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -266,5 +243,27 @@
    "ME AMO"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble4",
+   "Bubble3",
+   "Bubble21"
+  ],
+  "frases": [
+   "cozinha organizada",
+   "amei demais",
+   "meu favorito!"
+  ],
+  "manchete": [
+   "pra deixar a cozinha",
+   "LINDA"
+  ],
+  "tema": "Cozinha"
  }
 ]
