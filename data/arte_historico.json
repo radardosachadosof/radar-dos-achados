@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "coral",
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble20",
-   "Bubble21",
-   "Bubble4"
-  ],
-  "frases": [
-   "seu pet vai amar",
-   "amei demais",
-   "queridinho da Shopee"
-  ],
-  "manchete": [
-   "seu pet vai",
-   "AMAR"
-  ],
-  "tema": "Pets"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "amarelo",
@@ -266,5 +243,28 @@
    "ROTINA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia",
+   "coral",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble14",
+   "Bubble8",
+   "Bubble16"
+  ],
+  "frases": [
+   "vem em kit",
+   "vale cada centavo",
+   "fácil de usar"
+  ],
+  "manchete": [
+   "me cuido,",
+   "ME AMO"
+  ],
+  "tema": "Beleza"
  }
 ]

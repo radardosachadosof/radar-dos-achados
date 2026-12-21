@@ -1,5 +1,5 @@
 {
- "contador": 237,
+ "contador": 238,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1280,6 +1280,10 @@
     "instagram": "18028223228715139",
     "facebook": "1285421497997084_122129299515496709"
    }
+  },
+  "58268995587": {
+   "data": "2026-12-21T02:40:04.793271-03:00",
+   "numero": 238
   }
  },
  "precos": {
@@ -2620,10 +2624,46 @@
     "data": "2026-12-20T01:59:37.156410-03:00",
     "preco": 14.99
    }
+  ],
+  "58268995587": [
+   {
+    "data": "2026-12-21T02:40:04.793259-03:00",
+    "preco": 19.98
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "58268995587",
+  "nome": "ANA1108 Kit 13 Pincéis de Maquiagem Profissional + Necessaire Estojo Organizador",
+  "preco": 19.98,
+  "preco_original": 45.41,
+  "desconto": 56,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtjku0te77k142",
+  "link": "https://s.shopee.com.br/AAJfYheRyq",
+  "link_produto": "https://shopee.com.br/product/418205294/58268995587",
+  "vendas": 4953,
+  "nota": 4.8,
+  "loja": "ANA 1108  Loja Oficial",
+  "palavra": "necessaire",
+  "categoria": "Beleza",
+  "pontos": 173.69503075817434,
+  "bonus_tendencia": 24.7,
+  "numero": 238,
+  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ ANA1108 Kit 13 Pincéis de Maquiagem Profissional + Necessaire Estojo Organizador\n\n💸 De R$ 45,41 por R$ 19,98 (56% OFF)\n⭐ 4.8 • +4953 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 238 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 238,
+   "id": "58268995587",
+   "nome": "ANA1108 Kit 13 Pincéis de Maquiagem Profissional + Necessaire Estojo Organizador",
+   "preco": 19.98,
+   "preco_original": 45.41,
+   "desconto": 56,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtjku0te77k142",
+   "link": "https://s.shopee.com.br/AAJfYheRyq",
+   "categoria": "Beleza"
+  },
   {
    "numero": 237,
    "id": "23697830604",
@@ -4811,17 +4851,6 @@
    "desconto": 64,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hi-meiay4l437d37e",
    "link": "https://s.shopee.com.br/4fwpRQ1oDi",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 38,
-   "id": "58255159172",
-   "nome": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
-   "preco": 21.79,
-   "preco_original": 55.87,
-   "desconto": 61,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439",
-   "link": "https://s.shopee.com.br/9APDnL1pcX",
    "categoria": "Outros"
   }
  ]
