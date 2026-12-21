@@ -1283,7 +1283,11 @@
   },
   "58268995587": {
    "data": "2026-12-21T02:40:04.793271-03:00",
-   "numero": 238
+   "numero": 238,
+   "redes": {
+    "instagram": "18129992686929260",
+    "facebook": "1285421497997084_122129497881496709"
+   }
   }
  },
  "precos": {
@@ -2632,26 +2636,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58268995587",
-  "nome": "ANA1108 Kit 13 Pincéis de Maquiagem Profissional + Necessaire Estojo Organizador",
-  "preco": 19.98,
-  "preco_original": 45.41,
-  "desconto": 56,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtjku0te77k142",
-  "link": "https://s.shopee.com.br/AAJfYheRyq",
-  "link_produto": "https://shopee.com.br/product/418205294/58268995587",
-  "vendas": 4953,
-  "nota": 4.8,
-  "loja": "ANA 1108  Loja Oficial",
-  "palavra": "necessaire",
-  "categoria": "Beleza",
-  "pontos": 173.69503075817434,
-  "bonus_tendencia": 24.7,
-  "numero": 238,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ ANA1108 Kit 13 Pincéis de Maquiagem Profissional + Necessaire Estojo Organizador\n\n💸 De R$ 45,41 por R$ 19,98 (56% OFF)\n⭐ 4.8 • +4953 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 238 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 238,
