@@ -115,7 +115,11 @@
   },
   "23199020709": {
    "data": "2026-12-21T18:03:24.849530-03:00",
-   "numero": 239
+   "numero": 239,
+   "redes": {
+    "instagram": "18101640182151781",
+    "facebook": "1285421497997084_122129646753496709"
+   }
   },
   "57653356201": {
    "data": "2026-10-04T18:39:03.755323-03:00",
@@ -2636,26 +2640,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "23199020709",
-  "nome": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
-  "preco": 30.98,
-  "preco_original": 99.94,
-  "desconto": 69,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
-  "link": "https://s.shopee.com.br/3VmmUrepzr",
-  "link_produto": "https://shopee.com.br/product/1531826276/23199020709",
-  "vendas": 5056,
-  "nota": 4.9,
-  "loja": "PENGFA TECH LTDA",
-  "palavra": "utensilios cozinha",
-  "categoria": "Cozinha",
-  "pontos": 169.70883736232585,
-  "bonus_tendencia": 0.0,
-  "numero": 239,
-  "legenda": "👀 Olha o que o radar encontrou:\n\n🛍️ Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco…\n\n💸 De R$ 99,94 por R$ 30,98 (69% OFF)\n⭐ 4.9 • +5056 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 239 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 239,
