@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble14",
-   "Bubble1",
-   "Bubble16"
-  ],
-  "frases": [
-   "pro seu bichinho",
-   "perfeito pro dia a dia",
-   "estética de Pinterest"
-  ],
-  "manchete": [
-   "achadinho pro seu",
-   "BICHINHO"
-  ],
-  "tema": "Pets"
- },
- {
   "fundo": "creme",
   "destaques": [
    "coral",
@@ -263,6 +242,29 @@
   "manchete": [
    "pra deixar a cozinha",
    "LINDA"
+  ],
+  "tema": "Cozinha"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble11",
+   "Bubble20",
+   "Bubble9"
+  ],
+  "frases": [
+   "aço inox resistente",
+   "bem avaliado",
+   "prático no dia a dia"
+  ],
+  "manchete": [
+   "sua cozinha mais",
+   "PRÁTICA"
   ],
   "tema": "Cozinha"
  }
