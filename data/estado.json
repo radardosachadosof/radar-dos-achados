@@ -1,5 +1,5 @@
 {
- "contador": 241,
+ "contador": 242,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1300,6 +1300,10 @@
     "instagram": "18289405354295577",
     "facebook": "1285421497997084_122129913027496709"
    }
+  },
+  "19899586753": {
+   "data": "2026-12-23T15:59:14.237759-03:00",
+   "numero": 242
   }
  },
  "precos": {
@@ -2660,10 +2664,46 @@
     "data": "2026-12-22T22:24:12.534671-03:00",
     "preco": 45.99
    }
+  ],
+  "19899586753": [
+   {
+    "data": "2026-12-23T15:59:14.237747-03:00",
+    "preco": 59.99
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "19899586753",
+  "nome": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+  "preco": 59.99,
+  "preco_original": 199.97,
+  "desconto": 70,
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+  "link": "https://s.shopee.com.br/6q3HV8aaO8",
+  "link_produto": "https://shopee.com.br/product/1103946075/19899586753",
+  "vendas": 7124,
+  "nota": 4.8,
+  "loja": "JX VERDE",
+  "palavra": "fone bluetooth",
+  "categoria": "Outros",
+  "pontos": 164.76273125718984,
+  "bonus_tendencia": 0.0,
+  "numero": 242,
+  "legenda": "✨ Achadinho do dia!\n\n🛍️ Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up\n\n💸 De R$ 199,97 por R$ 59,99 (70% OFF)\n⭐ 4.8 • +7124 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 242 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 242,
+   "id": "19899586753",
+   "nome": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+   "preco": 59.99,
+   "preco_original": 199.97,
+   "desconto": 70,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+   "link": "https://s.shopee.com.br/6q3HV8aaO8",
+   "categoria": "Outros"
+  },
   {
    "numero": 241,
    "id": "20999580796",
@@ -4852,17 +4892,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260y-mkb9inobqd5495",
    "link": "https://s.shopee.com.br/70KkPjCxWH",
    "categoria": "Cozinha"
-  },
-  {
-   "numero": 42,
-   "id": "23592921540",
-   "nome": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
-   "preco": 13.59,
-   "preco_original": 38.83,
-   "desconto": 65,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
-   "link": "https://s.shopee.com.br/905onP19S6",
-   "categoria": "Pets"
   }
  ]
 }

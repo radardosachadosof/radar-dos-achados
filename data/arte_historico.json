@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble21",
-   "Bubble4",
-   "Bubble17"
-  ],
-  "frases": [
-   "aço inox resistente",
-   "cara de loja cara",
-   "fácil de usar"
-  ],
-  "manchete": [
-   "o achado que sua",
-   "COZINHA PEDIU"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -264,6 +243,29 @@
   "manchete": [
    "pra levar",
    "PRA TODO LADO"
+  ],
+  "tema": "Tecnologia"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "coral",
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble12",
+   "Bubble15",
+   "Bubble8"
+  ],
+  "frases": [
+   "leva pra todo lado",
+   "deixa tudo mais bonito",
+   "útil de verdade"
+  ],
+  "manchete": [
+   "vale cada",
+   "CENTAVO"
   ],
   "tema": "Tecnologia"
  }
