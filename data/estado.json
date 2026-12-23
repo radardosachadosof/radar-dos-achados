@@ -1295,7 +1295,11 @@
   },
   "20999580796": {
    "data": "2026-12-22T22:24:12.534680-03:00",
-   "numero": 241
+   "numero": 241,
+   "redes": {
+    "instagram": "18289405354295577",
+    "facebook": "1285421497997084_122129913027496709"
+   }
   }
  },
  "precos": {
@@ -2658,26 +2662,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "20999580796",
-  "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
-  "preco": 45.99,
-  "preco_original": 153.3,
-  "desconto": 70,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
-  "link": "https://s.shopee.com.br/4LLtUW86Vo",
-  "link_produto": "https://shopee.com.br/product/1209650911/20999580796",
-  "vendas": 3645,
-  "nota": 4.9,
-  "loja": "TRADENO ECOMERCE",
-  "palavra": "suporte celular",
-  "categoria": "Outros",
-  "pontos": 172.88191836471506,
-  "bonus_tendencia": 0.0,
-  "numero": 241,
-  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W…\n\n💸 De R$ 153,30 por R$ 45,99 (70% OFF)\n⭐ 4.9 • +3645 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 241 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 241,
