@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "coral",
-   "salvia",
-   "rosa",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble6",
-   "Bubble9",
-   "Bubble13"
-  ],
-  "frases": [
-   "organiza tudinho",
-   "achado do dia",
-   "meu favorito!"
-  ],
-  "manchete": [
-   "organizar ficou",
-   "FÁCIL"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -267,5 +243,28 @@
    "PRÁTICA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "coral",
+   "salvia",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble1",
+   "Bubble13",
+   "Bubble5"
+  ],
+  "frases": [
+   "luz de LED",
+   "cheio de charme",
+   "ótimo pra presentear"
+  ],
+  "manchete": [
+   "pra levar",
+   "PRA TODO LADO"
+  ],
+  "tema": "Tecnologia"
  }
 ]
