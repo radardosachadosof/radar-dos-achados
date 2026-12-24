@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble1",
-   "Bubble3",
-   "Bubble16"
-  ],
-  "frases": [
-   "recarregável",
-   "lindo e funcional",
-   "bem avaliado"
-  ],
-  "manchete": [
-   "você precisa",
-   "DISSO"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "creme",
   "destaques": [
    "amarelo",
@@ -269,5 +246,28 @@
    "ORGANIZADA"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "salvia",
+   "coral",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble18",
+   "Bubble2",
+   "Bubble9"
+  ],
+  "frases": [
+   "resistente à água",
+   "design minimalista",
+   "achado do dia"
+  ],
+  "manchete": [
+   "pra facilitar sua",
+   "ROTINA"
+  ],
+  "tema": null
  }
 ]
