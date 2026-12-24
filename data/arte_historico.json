@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "coral",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble2",
-   "Bubble12",
-   "Bubble11"
-  ],
-  "frases": [
-   "leva pra todo lado",
-   "útil de verdade",
-   "prático no dia a dia"
-  ],
-  "manchete": [
-   "tecnologia que",
-   "FACILITA"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -268,5 +245,29 @@
    "CENTAVO"
   ],
   "tema": "Tecnologia"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "coral",
+   "rosa",
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble16",
+   "Bubble6",
+   "Bubble19"
+  ],
+  "frases": [
+   "adeus bagunça",
+   "simples e lindo",
+   "queridinho da Shopee"
+  ],
+  "manchete": [
+   "sua casa mais",
+   "ORGANIZADA"
+  ],
+  "tema": "Organização"
  }
 ]
