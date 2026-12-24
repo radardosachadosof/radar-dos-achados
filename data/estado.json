@@ -187,7 +187,11 @@
   },
   "22994820028": {
    "data": "2026-12-23T22:28:40.199076-03:00",
-   "numero": 243
+   "numero": 243,
+   "redes": {
+    "instagram": "18241830958324108",
+    "facebook": "1285421497997084_122130122751496709"
+   }
   },
   "22094000249": {
    "data": "2026-10-06T21:41:06.972784-03:00",
@@ -2676,26 +2680,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "22994820028",
-  "nome": "Suporte Organizador de Parede Adesivo Alta Resistência para Shampoo Banheiro e Cozinha",
-  "preco": 11.98,
-  "preco_original": 35.24,
-  "desconto": 66,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mju1knjp0ykh49",
-  "link": "https://s.shopee.com.br/3B9zjFGbvf",
-  "link_produto": "https://shopee.com.br/product/1553175352/22994820028",
-  "vendas": 3524,
-  "nota": 4.8,
-  "loja": "hogarutilidades",
-  "palavra": "organizador cozinha",
-  "categoria": "Cozinha",
-  "pontos": 162.57884942583644,
-  "bonus_tendencia": 0.0,
-  "numero": 243,
-  "legenda": "🚨 Achado detectado no radar!\n\n🛍️ Suporte Organizador de Parede Adesivo Alta Resistência para Shampoo Banheiro e Cozinha\n\n💸 De R$ 35,24 por R$ 11,98 (66% OFF)\n⭐ 4.8 • +3524 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 243 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 243,
