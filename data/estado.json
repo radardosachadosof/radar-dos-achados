@@ -135,7 +135,11 @@
   },
   "15295040993": {
    "data": "2026-12-25T22:10:34.124783-03:00",
-   "numero": 245
+   "numero": 245,
+   "redes": {
+    "instagram": "18112510490342690",
+    "facebook": "1285421497997084_122130578709496709"
+   }
   },
   "22694204664": {
    "data": "2026-11-06T16:24:25.789557-03:00",
@@ -2684,26 +2688,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "15295040993",
-  "nome": "FADVAN Cílios Volume Formato YY 0,05 0,07 C D L M 6-15MM Olhos de Raposa Cílios Brasileiras",
-  "preco": 14.99,
-  "preco_original": 46.84,
-  "desconto": 68,
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6dhhwatj801",
-  "link": "https://s.shopee.com.br/1qed8o8PTZ",
-  "link_produto": "https://shopee.com.br/product/711418084/15295040993",
-  "vendas": 14497,
-  "nota": 4.8,
-  "loja": "fadvan.br",
-  "palavra": "maquiagem",
-  "categoria": "Beleza",
-  "pontos": 170.80661108053044,
-  "bonus_tendencia": 0.0,
-  "numero": 245,
-  "legenda": "💥 Oferta fresquinha!\n\n🛍️ FADVAN Cílios Volume Formato YY 0,05 0,07 C D L M 6-15MM Olhos de Raposa Cílios…\n\n💸 De R$ 46,84 por R$ 14,99 (68% OFF)\n⭐ 4.8 • +14497 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 245 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 245,
