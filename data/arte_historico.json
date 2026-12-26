@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble14",
-   "Bubble19",
-   "Bubble13"
-  ],
-  "frases": [
-   "momento autocuidado",
-   "queridinho da Shopee",
-   "ótimo pra presentear"
-  ],
-  "manchete": [
-   "me cuido,",
-   "ME AMO"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -269,5 +247,27 @@
    "ROTINA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble20",
+   "Bubble14",
+   "Bubble21"
+  ],
+  "frases": [
+   "me cuido, me amo",
+   "perfeito pro dia a dia",
+   "vale cada centavo"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
