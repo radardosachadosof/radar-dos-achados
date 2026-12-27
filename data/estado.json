@@ -1167,7 +1167,11 @@
   },
   "23598482764": {
    "data": "2026-12-27T15:03:59.444826-03:00",
-   "numero": 247
+   "numero": 247,
+   "redes": {
+    "instagram": "17910770541353390",
+    "facebook": "1285421497997084_122130960027496709"
+   }
   },
   "22798746244": {
    "data": "2026-11-29T17:30:30.117039-03:00",
@@ -2692,27 +2696,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "23598482764",
-  "nome": "Tela de proteção para cachorro ou bebê cerca para interior de casa -PROMOÇÃO! ENVIO IMEDIATO!!!",
-  "preco": 37.9,
-  "preco_original": 114.85,
-  "desconto": 67,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9z7hig3vm6aa1",
-  "link": "https://s.shopee.com.br/W9KRMwZn2",
-  "link_produto": "https://shopee.com.br/product/1097148583/23598482764",
-  "vendas": 3517,
-  "nota": 4.7,
-  "loja": "jvch21my_o",
-  "palavra": "acessorios pet",
-  "categoria": "Pets",
-  "pontos": 168.34370024882355,
-  "bonus_tendencia": 14.7,
-  "baixou_de": 39.9,
-  "numero": 247,
-  "legenda": "💥 Oferta fresquinha!\n\n🛍️ Tela de proteção para cachorro ou bebê cerca para interior de casa -PROMOÇÃO! ENVIO…\n\n📉 BAIXOU! Estava R$ 39,90\n💸 De R$ 114,85 por R$ 37,90 (67% OFF)\n⭐ 4.7 • +3517 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 247 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 247,
