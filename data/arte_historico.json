@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble5",
-   "Bubble1",
-   "Bubble12"
-  ],
-  "frases": [
-   "achado do dia",
-   "estética de Pinterest",
-   "facilita a rotina"
-  ],
-  "manchete": [
-   "olha que",
-   "ACHADO"
-  ],
-  "tema": null
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "rosa",
@@ -270,5 +249,26 @@
    "AMAR"
   ],
   "tema": "Pets"
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble6",
+   "Bubble8",
+   "Bubble18"
+  ],
+  "frases": [
+   "leva pra qualquer lugar",
+   "prático no dia a dia",
+   "cheio de charme"
+  ],
+  "manchete": [
+   "cozinhar ficou mais",
+   "FÁCIL"
+  ],
+  "tema": "Cozinha"
  }
 ]

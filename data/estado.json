@@ -1,5 +1,5 @@
 {
- "contador": 247,
+ "contador": 248,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -142,12 +142,8 @@
    }
   },
   "22694204664": {
-   "data": "2026-11-06T16:24:25.789557-03:00",
-   "numero": 165,
-   "redes": {
-    "instagram": "18105485351365147",
-    "facebook": "1285421497997084_122119041405496709"
-   }
+   "data": "2026-12-27T19:16:19.427482-03:00",
+   "numero": 248
   },
   "52658057285": {
    "data": "2026-11-11T23:16:18.486072-03:00",
@@ -1515,6 +1511,10 @@
    {
     "data": "2026-11-06T16:24:25.789543-03:00",
     "preco": 29.98
+   },
+   {
+    "data": "2026-12-27T19:16:19.427471-03:00",
+    "preco": 29.98
    }
   ],
   "52658057285": [
@@ -2696,8 +2696,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "22694204664",
+  "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+  "preco": 29.98,
+  "preco_original": 99.93,
+  "desconto": 70,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
+  "link": "https://s.shopee.com.br/8VBcFOTmi7",
+  "link_produto": "https://shopee.com.br/product/1531826276/22694204664",
+  "vendas": 6756,
+  "nota": 4.9,
+  "loja": "PENGFA TECH LTDA",
+  "palavra": "utensilios cozinha",
+  "categoria": "Cozinha",
+  "pontos": 176.1511969206639,
+  "bonus_tendencia": 0.0,
+  "numero": 248,
+  "legenda": "🚨 Achado detectado no radar!\n\n🛍️ Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v\n\n💸 De R$ 99,93 por R$ 29,98 (70% OFF)\n⭐ 4.9 • +6756 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 248 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 248,
+   "id": "22694204664",
+   "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+   "preco": 29.98,
+   "preco_original": 99.93,
+   "desconto": 70,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
+   "link": "https://s.shopee.com.br/8VBcFOTmi7",
+   "categoria": "Cozinha"
+  },
   {
    "numero": 247,
    "id": "23598482764",
@@ -4886,17 +4916,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s2fzf7xtl18d",
    "link": "https://s.shopee.com.br/4qGIpBrvIe",
    "categoria": "Pets"
-  },
-  {
-   "numero": 48,
-   "id": "58252296191",
-   "nome": "Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 17'' Grande Capacidade Viagem Trabalho",
-   "preco": 29.99,
-   "preco_original": 93.72,
-   "desconto": 68,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mtxr443g2ha9f6",
-   "link": "https://s.shopee.com.br/3qNkdHx9t8",
-   "categoria": "Outros"
   }
  ]
 }
