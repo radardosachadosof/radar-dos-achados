@@ -1,26 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble18",
-   "Bubble21",
-   "Bubble11"
-  ],
-  "frases": [
-   "me cuido, me amo",
-   "cabe em qualquer cantinho",
-   "simples e lindo"
-  ],
-  "manchete": [
-   "o queridinho da",
-   "NECESSAIRE"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -267,5 +246,29 @@
    "DO DIA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "rosa",
+   "coral",
+   "amarelo",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble5",
+   "Bubble15",
+   "Bubble16"
+  ],
+  "frases": [
+   "pro seu bichinho",
+   "lindo e funcional",
+   "fofo demais"
+  ],
+  "manchete": [
+   "seu pet vai",
+   "AMAR"
+  ],
+  "tema": "Pets"
  }
 ]
