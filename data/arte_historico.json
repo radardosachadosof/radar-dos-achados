@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "coral"
-  ],
-  "baloes": [
-   "Bubble6",
-   "Bubble20",
-   "Bubble8"
-  ],
-  "frases": [
-   "leva pra qualquer lugar",
-   "cheio de charme",
-   "fofo demais"
-  ],
-  "manchete": [
-   "pra deixar a cozinha",
-   "LINDA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia"
@@ -269,5 +246,26 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble11",
+   "Bubble12",
+   "Bubble13"
+  ],
+  "frases": [
+   "meu favorito!",
+   "cara de loja cara",
+   "amei demais"
+  ],
+  "manchete": [
+   "achadinho",
+   "DO DIA"
+  ],
+  "tema": null
  }
 ]
