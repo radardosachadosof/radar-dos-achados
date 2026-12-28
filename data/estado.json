@@ -399,7 +399,11 @@
   },
   "55666184367": {
    "data": "2026-12-28T03:31:24.964683-03:00",
-   "numero": 249
+   "numero": 249,
+   "redes": {
+    "instagram": "18139575289775558",
+    "facebook": "1285421497997084_122131051365496709"
+   }
   },
   "40579805420": {
    "data": "2026-10-15T09:55:04.008073-03:00",
@@ -2700,26 +2704,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "55666184367",
-  "nome": "ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 Grande Capacidade com 2 Formas de Beber para Viagem e Esporte",
-  "preco": 44.99,
-  "preco_original": 99.98,
-  "desconto": 55,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-muvpgy6h648z59",
-  "link": "https://s.shopee.com.br/5VY1DshA1k",
-  "link_produto": "https://shopee.com.br/product/1350045638/55666184367",
-  "vendas": 6556,
-  "nota": 5.0,
-  "loja": "Romantic.Crown.07",
-  "palavra": "garrafa termica",
-  "categoria": "Cozinha",
-  "pontos": 173.839223987652,
-  "bonus_tendencia": 27.0,
-  "numero": 249,
-  "legenda": "🔥 Tá barato demais pra deixar passar!\n\n🛍️ ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 Grande Capacidade com 2 Formas de…\n\n💸 De R$ 99,98 por R$ 44,99 (55% OFF)\n⭐ 5.0 • +6556 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 249 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 249,
