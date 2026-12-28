@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "rosa",
-   "coral",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble17",
-   "Bubble13",
-   "Bubble15"
-  ],
-  "frases": [
-   "resistente à água",
-   "design minimalista",
-   "cara de loja cara"
-  ],
-  "manchete": [
-   "pra facilitar sua",
-   "ROTINA"
-  ],
-  "tema": null
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia",
@@ -268,6 +245,27 @@
   "manchete": [
    "cozinhar ficou mais",
    "FÁCIL"
+  ],
+  "tema": "Cozinha"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble14",
+   "Bubble4",
+   "Bubble19"
+  ],
+  "frases": [
+   "facilita o preparo",
+   "bem avaliado",
+   "fácil de usar"
+  ],
+  "manchete": [
+   "sua cozinha mais",
+   "PRÁTICA"
   ],
   "tema": "Cozinha"
  }
