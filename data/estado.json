@@ -1,5 +1,5 @@
 {
- "contador": 249,
+ "contador": 250,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -178,8 +178,8 @@
    }
   },
   "58200459415": {
-   "data": "2026-10-06T12:30:08.748561-03:00",
-   "numero": 30
+   "data": "2026-12-28T19:27:54.029651-03:00",
+   "numero": 250
   },
   "58211381206": {
    "data": "2026-10-06T15:32:54.200066-03:00",
@@ -1565,6 +1565,10 @@
    {
     "data": "2026-10-06T12:30:08.748551-03:00",
     "preco": 13.91
+   },
+   {
+    "data": "2026-12-28T19:27:54.029641-03:00",
+    "preco": 13.91
    }
   ],
   "58211381206": [
@@ -2704,8 +2708,38 @@
    }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "58200459415",
+  "nome": "Papel De Parede Premiun Ripado Adesivo Cabeceira Com Faixa Meia Parede Luxo Quarto Casa",
+  "preco": 13.91,
+  "preco_original": 38.64,
+  "desconto": 64,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgtijylwhn9gbb",
+  "link": "https://s.shopee.com.br/1BP2xQbaA5",
+  "link_produto": "https://shopee.com.br/product/1500497716/58200459415",
+  "vendas": 4672,
+  "nota": 4.7,
+  "loja": "bellalardecoraes",
+  "palavra": "decoracao quarto",
+  "categoria": "Outros",
+  "pontos": 155.53426756972013,
+  "bonus_tendencia": 0.0,
+  "numero": 250,
+  "legenda": "💥 Oferta fresquinha!\n\n🛍️ Papel De Parede Premiun Ripado Adesivo Cabeceira Com Faixa Meia Parede Luxo Quarto Casa\n\n💸 De R$ 38,64 por R$ 13,91 (64% OFF)\n⭐ 4.7 • +4672 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 250 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 250,
+   "id": "58200459415",
+   "nome": "Papel De Parede Premiun Ripado Adesivo Cabeceira Com Faixa Meia Parede Luxo Quarto Casa",
+   "preco": 13.91,
+   "preco_original": 38.64,
+   "desconto": 64,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgtijylwhn9gbb",
+   "link": "https://s.shopee.com.br/1BP2xQbaA5",
+   "categoria": "Outros"
+  },
   {
    "numero": 249,
    "id": "55666184367",
@@ -4893,17 +4927,6 @@
    "desconto": 66,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mndneuqbbbwh90",
    "link": "https://s.shopee.com.br/60SGPJ8vrx",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 50,
-   "id": "43781714813",
-   "nome": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-   "preco": 19.99,
-   "preco_original": 60.58,
-   "desconto": 67,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gj-mphmbiylea6l6d",
-   "link": "https://s.shopee.com.br/2BFXqGJ7pD",
    "categoria": "Outros"
   }
  ]

@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "salvia",
-   "coral",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble14",
-   "Bubble8",
-   "Bubble16"
-  ],
-  "frases": [
-   "vem em kit",
-   "vale cada centavo",
-   "fácil de usar"
-  ],
-  "manchete": [
-   "me cuido,",
-   "ME AMO"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "creme",
   "destaques": [
    "salvia",
@@ -268,5 +245,27 @@
    "PRÁTICA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "salvia",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble2",
+   "Bubble20",
+   "Bubble13"
+  ],
+  "frases": [
+   "deixa tudo mais bonito",
+   "cabe em qualquer cantinho",
+   "ótimo pra presentear"
+  ],
+  "manchete": [
+   "o achado que",
+   "FALTAVA"
+  ],
+  "tema": null
  }
 ]
