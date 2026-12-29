@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "salvia",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble4",
-   "Bubble3",
-   "Bubble21"
-  ],
-  "frases": [
-   "cozinha organizada",
-   "amei demais",
-   "meu favorito!"
-  ],
-  "manchete": [
-   "pra deixar a cozinha",
-   "LINDA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "pessego",
   "destaques": [
    "rosa",
@@ -267,5 +245,27 @@
    "FALTAVA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia",
+   "rosa"
+  ],
+  "baloes": [
+   "Bubble12",
+   "Bubble3",
+   "Bubble9"
+  ],
+  "frases": [
+   "vem em kit",
+   "útil de verdade",
+   "design minimalista"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
