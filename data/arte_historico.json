@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "pessego",
-  "destaques": [
-   "rosa",
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble11",
-   "Bubble20",
-   "Bubble9"
-  ],
-  "frases": [
-   "aço inox resistente",
-   "bem avaliado",
-   "prático no dia a dia"
-  ],
-  "manchete": [
-   "sua cozinha mais",
-   "PRÁTICA"
-  ],
-  "tema": "Cozinha"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "coral",
@@ -267,5 +244,28 @@
    "NECESSAIRE"
   ],
   "tema": "Beleza"
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "coral",
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble11",
+   "Bubble16",
+   "Bubble6"
+  ],
+  "frases": [
+   "adeus bagunça",
+   "facilita a rotina",
+   "estética de Pinterest"
+  ],
+  "manchete": [
+   "pra facilitar sua",
+   "ROTINA"
+  ],
+  "tema": "Organização"
  }
 ]
