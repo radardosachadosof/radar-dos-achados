@@ -599,7 +599,11 @@
   },
   "58208866676": {
    "data": "2026-12-29T04:06:09.834089-03:00",
-   "numero": 251
+   "numero": 251,
+   "redes": {
+    "instagram": "17970954704984272",
+    "facebook": "1285421497997084_122131256517496709"
+   }
   },
   "23993565028": {
    "data": "2026-10-21T21:54:43.086841-03:00",
@@ -2712,26 +2716,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58208866676",
-  "nome": "Kit 2 Bolsa Necessaire Feminino Cosmético De Couro PU De Grande Capacidade Em Alto Qualidade",
-  "preco": 25.98,
-  "preco_original": 60.42,
-  "desconto": 57,
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwu-mn2909rquneq8a",
-  "link": "https://s.shopee.com.br/115clQuwOI",
-  "link_produto": "https://shopee.com.br/product/1439190466/58208866676",
-  "vendas": 1785,
-  "nota": 4.8,
-  "loja": "WISH BOLSAS",
-  "palavra": "necessaire",
-  "categoria": "Beleza",
-  "pontos": 163.3997830528314,
-  "bonus_tendencia": 15.4,
-  "numero": 251,
-  "legenda": "💥 Oferta fresquinha!\n\n🛍️ Kit 2 Bolsa Necessaire Feminino Cosmético De Couro PU De Grande Capacidade Em Alto…\n\n💸 De R$ 60,42 por R$ 25,98 (57% OFF)\n⭐ 4.8 • +1785 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 251 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 251,
