@@ -1139,7 +1139,11 @@
   },
   "58257479264": {
    "data": "2026-12-29T22:52:39.747680-03:00",
-   "numero": 253
+   "numero": 253,
+   "redes": {
+    "instagram": "18668119117062869",
+    "facebook": "1285421497997084_122131426425496709"
+   }
   },
   "18799676156": {
    "data": "2026-12-27T02:44:24.596023-03:00",
@@ -2720,26 +2724,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "58257479264",
-  "nome": "Mochila Masculina Grande Reforçada Resistente à Água para Faculdade Trabalho e Uso Diário",
-  "preco": 59.9,
-  "preco_original": 199.67,
-  "desconto": 70,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mm6ygc5xehacb1",
-  "link": "https://s.shopee.com.br/7pvyJbnk4w",
-  "link_produto": "https://shopee.com.br/product/1734810849/58257479264",
-  "vendas": 3571,
-  "nota": 4.9,
-  "loja": "Loja Oficial N&M 1",
-  "palavra": "mochila",
-  "categoria": "Outros",
-  "pontos": 176.59692211351208,
-  "bonus_tendencia": 17.2,
-  "numero": 253,
-  "legenda": "✨ Achadinho do dia!\n\n🛍️ Mochila Masculina Grande Reforçada Resistente à Água para Faculdade Trabalho e Uso Diário\n\n💸 De R$ 199,67 por R$ 59,90 (70% OFF)\n⭐ 4.9 • +3571 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 253 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 253,
