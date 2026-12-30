@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "rosado",
-  "destaques": [
-   "coral",
-   "salvia",
-   "amarelo"
-  ],
-  "baloes": [
-   "Bubble1",
-   "Bubble13",
-   "Bubble5"
-  ],
-  "frases": [
-   "luz de LED",
-   "cheio de charme",
-   "ótimo pra presentear"
-  ],
-  "manchete": [
-   "pra levar",
-   "PRA TODO LADO"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "coral",
@@ -267,5 +244,28 @@
    "ROTINA"
   ],
   "tema": "Organização"
+ },
+ {
+  "fundo": "pessego",
+  "destaques": [
+   "amarelo",
+   "rosa",
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble17",
+   "Bubble1",
+   "Bubble5"
+  ],
+  "frases": [
+   "amei demais",
+   "meu favorito!",
+   "queridinho da Shopee"
+  ],
+  "manchete": [
+   "olha que",
+   "ACHADO"
+  ],
+  "tema": null
  }
 ]
