@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "coral",
-   "rosa",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble12",
-   "Bubble15",
-   "Bubble8"
-  ],
-  "frases": [
-   "leva pra todo lado",
-   "deixa tudo mais bonito",
-   "útil de verdade"
-  ],
-  "manchete": [
-   "vale cada",
-   "CENTAVO"
-  ],
-  "tema": "Tecnologia"
- },
- {
   "fundo": "creme",
   "destaques": [
    "coral",
@@ -265,6 +242,30 @@
   "manchete": [
    "olha que",
    "ACHADO"
+  ],
+  "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "rosa",
+   "salvia",
+   "coral",
+   "amarelo"
+  ],
+  "baloes": [
+   "Bubble13",
+   "Bubble14",
+   "Bubble18"
+  ],
+  "frases": [
+   "resistente à água",
+   "fofo demais",
+   "achado do dia"
+  ],
+  "manchete": [
+   "simples e",
+   "LINDO"
   ],
   "tema": null
  }
