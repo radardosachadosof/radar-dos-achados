@@ -291,7 +291,11 @@
   },
   "22798224799": {
    "data": "2027-01-01T16:51:44.845207-03:00",
-   "numero": 256
+   "numero": 256,
+   "redes": {
+    "instagram": "18592533904075092",
+    "facebook": "1285421497997084_122132009259496709"
+   }
   },
   "40010876912": {
    "data": "2026-10-10T18:28:04.683531-03:00",
@@ -2742,26 +2746,7 @@
    }
   ]
  },
- "pendente": {
-  "id": "22798224799",
-  "nome": "Papel de Parede Autocolante Textura Madeira 5m x 45cm, Impermeável Removível, Ideal para Parede, Móveis, Sala e Quarto",
-  "preco": 18.99,
-  "preco_original": 51.32,
-  "desconto": 63,
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mndneuqbbbwh90",
-  "link": "https://s.shopee.com.br/1DBlrx1Et",
-  "link_produto": "https://shopee.com.br/product/1416381986/22798224799",
-  "vendas": 3298,
-  "nota": 4.8,
-  "loja": "Papel de Parede - Loja",
-  "palavra": "decoracao quarto",
-  "categoria": "Outros",
-  "pontos": 152.50007599298317,
-  "bonus_tendencia": 0.0,
-  "numero": 256,
-  "legenda": "🚨 Achado detectado no radar!\n\n🛍️ Papel de Parede Autocolante Textura Madeira 5m x 45cm, Impermeável Removível, Ideal para…\n\n💸 De R$ 51,32 por R$ 18,99 (63% OFF)\n⭐ 4.8 • +3298 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 256 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
-  "tentativas": 0
- },
+ "pendente": null,
  "ofertas": [
   {
    "numero": 256,
