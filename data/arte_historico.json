@@ -1,28 +1,5 @@
 [
  {
-  "fundo": "amarelo",
-  "destaques": [
-   "salvia",
-   "coral",
-   "rosa"
-  ],
-  "baloes": [
-   "Bubble18",
-   "Bubble2",
-   "Bubble9"
-  ],
-  "frases": [
-   "resistente à água",
-   "design minimalista",
-   "achado do dia"
-  ],
-  "manchete": [
-   "pra facilitar sua",
-   "ROTINA"
-  ],
-  "tema": null
- },
- {
   "fundo": "creme",
   "destaques": [
    "amarelo",
@@ -265,5 +242,26 @@
    "DO DIA"
   ],
   "tema": "Cozinha"
+ },
+ {
+  "fundo": "rosado",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble11",
+   "Bubble19",
+   "Bubble16"
+  ],
+  "frases": [
+   "resistente à água",
+   "fácil de usar",
+   "cara de loja cara"
+  ],
+  "manchete": [
+   "o achado que",
+   "FALTAVA"
+  ],
+  "tema": null
  }
 ]
