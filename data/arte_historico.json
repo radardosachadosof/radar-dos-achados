@@ -1,29 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "coral",
-   "rosa",
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble16",
-   "Bubble6",
-   "Bubble19"
-  ],
-  "frases": [
-   "adeus bagunça",
-   "simples e lindo",
-   "queridinho da Shopee"
-  ],
-  "manchete": [
-   "sua casa mais",
-   "ORGANIZADA"
-  ],
-  "tema": "Organização"
- },
- {
   "fundo": "amarelo",
   "destaques": [
    "salvia",
@@ -268,5 +244,26 @@
    "LINDO"
   ],
   "tema": null
+ },
+ {
+  "fundo": "amarelo",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble9",
+   "Bubble8",
+   "Bubble2"
+  ],
+  "frases": [
+   "cozinha organizada",
+   "cheio de charme",
+   "vale cada centavo"
+  ],
+  "manchete": [
+   "achadinho",
+   "DO DIA"
+  ],
+  "tema": "Cozinha"
  }
 ]

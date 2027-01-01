@@ -1,5 +1,5 @@
 {
- "contador": 254,
+ "contador": 255,
  "postados": {
   "22099285853": {
    "data": "2026-09-29T18:46:06.117480-03:00",
@@ -1312,6 +1312,10 @@
     "instagram": "18103299062476339",
     "facebook": "1285421497997084_122130080685496709"
    }
+  },
+  "43133655210": {
+   "data": "2026-12-31T22:54:41.304427-03:00",
+   "numero": 255
   }
  },
  "precos": {
@@ -2726,10 +2730,46 @@
     "data": "2026-12-23T15:59:14.237747-03:00",
     "preco": 59.99
    }
+  ],
+  "43133655210": [
+   {
+    "data": "2026-12-31T22:54:41.304417-03:00",
+    "preco": 49.98
+   }
   ]
  },
- "pendente": null,
+ "pendente": {
+  "id": "43133655210",
+  "nome": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
+  "preco": 49.98,
+  "preco_original": 99.96,
+  "desconto": 50,
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+  "link": "https://s.shopee.com.br/8poYgpue31",
+  "link_produto": "https://shopee.com.br/product/1350045638/43133655210",
+  "vendas": 2225,
+  "nota": 5.0,
+  "loja": "Romantic.Crown.07",
+  "palavra": "garrafa termica",
+  "categoria": "Cozinha",
+  "pontos": 165.91370869365912,
+  "bonus_tendencia": 25.0,
+  "numero": 255,
+  "legenda": "📡 O radar apitou!\n\n🛍️ ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem…\n\n💸 De R$ 99,96 por R$ 49,98 (50% OFF)\n⭐ 5.0 • +2225 vendidos\n\n💬 Comente ACHADO que eu te mando o link\n🔗 Ou procure o achado nº 255 no link da bio\n📲 Mais achados todo dia no Grupo VIP: link na bio\n\n⚠️ Preço e estoque podem mudar a qualquer momento.\n#publi • link de afiliado\n\n#achadinhos #achadosshopee #shopee #promocao #ofertas #radardosachados",
+  "tentativas": 0
+ },
  "ofertas": [
+  {
+   "numero": 255,
+   "id": "43133655210",
+   "nome": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
+   "preco": 49.98,
+   "preco_original": 99.96,
+   "desconto": 50,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+   "link": "https://s.shopee.com.br/8poYgpue31",
+   "categoria": "Cozinha"
+  },
   {
    "numero": 254,
    "id": "58208872077",
@@ -4917,17 +4957,6 @@
    "desconto": 65,
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfprp3yzdrm497",
    "link": "https://s.shopee.com.br/9APJygNOav",
-   "categoria": "Outros"
-  },
-  {
-   "numero": 55,
-   "id": "20099202888",
-   "nome": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
-   "preco": 22.9,
-   "preco_original": 60.26,
-   "desconto": 62,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
-   "link": "https://s.shopee.com.br/70KoD22GDo",
    "categoria": "Outros"
   }
  ]
