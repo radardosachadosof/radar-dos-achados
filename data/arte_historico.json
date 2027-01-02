@@ -1,27 +1,5 @@
 [
  {
-  "fundo": "creme",
-  "destaques": [
-   "amarelo",
-   "salvia"
-  ],
-  "baloes": [
-   "Bubble20",
-   "Bubble14",
-   "Bubble21"
-  ],
-  "frases": [
-   "me cuido, me amo",
-   "perfeito pro dia a dia",
-   "vale cada centavo"
-  ],
-  "manchete": [
-   "o queridinho da",
-   "NECESSAIRE"
-  ],
-  "tema": "Beleza"
- },
- {
   "fundo": "rosado",
   "destaques": [
    "salvia"
@@ -263,5 +241,26 @@
    "FALTAVA"
   ],
   "tema": null
+ },
+ {
+  "fundo": "creme",
+  "destaques": [
+   "salvia"
+  ],
+  "baloes": [
+   "Bubble21",
+   "Bubble12",
+   "Bubble15"
+  ],
+  "frases": [
+   "me cuido, me amo",
+   "simples e lindo",
+   "prático no dia a dia"
+  ],
+  "manchete": [
+   "o queridinho da",
+   "NECESSAIRE"
+  ],
+  "tema": "Beleza"
  }
 ]
